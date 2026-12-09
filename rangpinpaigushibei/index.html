@@ -1,0 +1,913 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>糖心制片厂传媒_影视内容制作与品牌影像_糖心制片厂传媒团队</title>
+<meta name="description" content="糖心制片厂传媒专注影视内容制作、品牌影像与短片创作，提供从策划、拍摄到后期的全流程服务，用真实故事与专业影像为品牌赋能。">
+<link rel="canonical" href="https://www.tangxin-studio.example/">
+<meta property="og:title" content="糖心制片厂传媒_影视内容制作与品牌影像_糖心制片厂传媒团队">
+<meta property="og:description" content="糖心制片厂传媒专注影视内容制作、品牌影像与短片创作，提供从策划、拍摄到后期的全流程服务。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#7a3fb0">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "糖心制片厂传媒",
+  "alternateName": "糖心制片厂",
+  "url": "https://www.tangxin-studio.example/",
+  "description": "糖心制片厂传媒是一家专注影视内容制作、品牌影像与短片创作的内容机构，提供策划、拍摄、后期全流程服务。",
+  "foundingDate": "2017",
+  "location": {
+    "@type": "Place",
+    "name": "上海"
+  },
+  "knowsAbout": ["影视内容制作", "品牌影像", "短片创作", "后期制作", "内容策划"],
+  "sameAs": []
+}
+</script>
+<style>
+  :root{
+    --brand:#7a3fb0;
+    --brand-2:#b25fd0;
+    --brand-deep:#4a1f72;
+    --accent:#ffb35c;
+    --ink:#231b2e;
+    --ink-soft:#5b5270;
+    --line:#e6dff0;
+    --bg:#faf7fd;
+    --bg-2:#f2ecf9;
+    --card:#ffffff;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(74,31,114,.10);
+    --shadow-sm:0 4px 14px rgba(74,31,114,.08);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  .wrap{width:min(1180px,92%);margin:0 auto}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+  .skip:focus{left:1rem;top:1rem}
+
+  /* 顶部导航 */
+  header.site{
+    position:sticky;top:0;z-index:100;
+    background:rgba(250,247,253,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.28rem;letter-spacing:.02em;color:var(--brand-deep)}
+  .logo .dot{width:34px;height:34px;border-radius:11px;background:linear-gradient(140deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;box-shadow:var(--shadow-sm)}
+  nav.main ul{display:flex;gap:.4rem;list-style:none;align-items:center}
+  nav.main a{padding:.45rem .8rem;border-radius:10px;font-size:.95rem;color:var(--ink-soft);font-weight:600;transition:.25s}
+  nav.main a:hover,nav.main a:focus-visible{background:var(--bg-2);color:var(--brand-deep)}
+  .nav-tools{display:flex;gap:.5rem;align-items:center}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+    border:none;cursor:pointer;font-family:inherit;font-weight:700;font-size:.95rem;
+    padding:.62rem 1.2rem;border-radius:999px;transition:.25s;
+  }
+  .btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 6px 18px rgba(122,63,176,.32)}
+  .btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 10px 24px rgba(122,63,176,.42)}
+  .btn-ghost{background:#fff;color:var(--brand-deep);border:1.5px solid var(--line)}
+  .btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand-2);background:var(--bg-2)}
+  .menu-toggle{display:none;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:.45rem .6rem;cursor:pointer}
+  .menu-toggle span{display:block;width:22px;height:2px;background:var(--brand-deep);margin:4px 0;border-radius:2px;transition:.25s}
+  .menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+  .menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+  /* Hero */
+  .hero{padding:clamp(2.5rem,6vw,5rem) 0 clamp(2rem,4vw,3.5rem);position:relative;overflow:hidden}
+  .hero::before{
+    content:"";position:absolute;right:-12%;top:-30%;width:55vw;height:55vw;max-width:720px;max-height:720px;
+    background:radial-gradient(circle at 40% 40%,rgba(178,95,208,.20),rgba(255,179,92,.10) 55%,transparent 70%);
+    border-radius:50%;z-index:0;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;position:relative;z-index:1}
+  .kicker{display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);color:var(--brand);font-weight:700;font-size:.85rem;padding:.35rem .9rem;border-radius:999px;box-shadow:var(--shadow-sm)}
+  .kicker i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+  h1{font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.25;letter-spacing:-.01em;margin:1rem 0;color:var(--ink)}
+  h1 em{font-style:normal;background:linear-gradient(120deg,var(--brand),var(--brand-2) 60%,var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero-desc{color:var(--ink-soft);font-size:clamp(1rem,1.4vw,1.08rem);max-width:36em}
+  .hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.6rem}
+  .hero-stats{display:flex;gap:clamp(1rem,3vw,2.4rem);margin-top:2rem;flex-wrap:wrap}
+  .hero-stats .st b{display:block;font-size:clamp(1.4rem,2.6vw,1.9rem);color:var(--brand-deep);line-height:1.1}
+  .hero-stats .st span{font-size:.82rem;color:var(--ink-soft)}
+  .hero-media{position:relative}
+  .hero-media .frame{border-radius:26px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;aspect-ratio:4/3.4}
+  .hero-media .frame img{width:100%;height:100%;object-fit:cover}
+  .hero-media .badge{
+    position:absolute;left:-10px;bottom:18px;background:#fff;border-radius:16px;padding:.7rem 1rem;
+    box-shadow:var(--shadow);display:flex;align-items:center;gap:.6rem;font-size:.85rem;font-weight:700;color:var(--brand-deep)
+  }
+  .hero-media .badge .ico{width:34px;height:34px;border-radius:50%;background:linear-gradient(140deg,var(--accent),#ff8f5c);display:grid;place-items:center;color:#fff;font-size:.95rem}
+
+  /* 通用 section */
+  section.block{padding:clamp(2.6rem,5vw,4.5rem) 0}
+  .sec-head{max-width:720px;margin-bottom:clamp(1.6rem,3vw,2.6rem)}
+  .sec-head .eyebrow{color:var(--brand);font-weight:800;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase}
+  h2{font-size:clamp(1.5rem,3vw,2.15rem);line-height:1.3;margin:.4rem 0 .7rem;color:var(--ink)}
+  .sec-head p{color:var(--ink-soft);font-size:1rem}
+  .alt-bg{background:var(--bg-2)}
+
+  /* 服务网格 */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.25rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+    box-shadow:var(--shadow-sm);transition:.3s;position:relative;overflow:hidden;
+  }
+  .card::after{content:"";position:absolute;inset:auto auto 0 0;height:4px;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));transition:.35s}
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d9cbe8}
+  .card:hover::after,.card:focus-within::after{width:100%}
+  .card .ico{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-size:1.35rem;background:linear-gradient(140deg,rgba(122,63,176,.14),rgba(255,179,92,.18));color:var(--brand-deep);margin-bottom:.9rem}
+  .card h3{font-size:1.12rem;margin-bottom:.45rem}
+  .card p{color:var(--ink-soft);font-size:.94rem}
+
+  /* 作品筛选 */
+  .filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem}
+  .chip{
+    border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);font-weight:700;font-size:.88rem;
+    padding:.45rem 1rem;border-radius:999px;cursor:pointer;font-family:inherit;transition:.22s;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand-deep)}
+  .chip.active{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff}
+  .works{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.25rem}
+  .work{
+    background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+    box-shadow:var(--shadow-sm);transition:.3s;display:flex;flex-direction:column;
+  }
+  .work:hover,.work:focus-within{transform:translateY(-6px);box-shadow:var(--shadow)}
+  .work .thumb{aspect-ratio:16/10;overflow:hidden;position:relative}
+  .work .thumb img{width:100%;height:100%;object-fit:cover;transition:.5s}
+  .work:hover .thumb img{transform:scale(1.05)}
+  .work .thumb .tag{position:absolute;top:.7rem;left:.7rem;background:rgba(35,27,46,.72);color:#fff;font-size:.74rem;font-weight:700;padding:.25rem .65rem;border-radius:999px;backdrop-filter:blur(4px)}
+  .work .body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+  .work .body h3{font-size:1.05rem}
+  .work .body p{color:var(--ink-soft);font-size:.9rem;flex:1}
+  .work .meta{display:flex;align-items:center;justify-content:space-between;margin-top:.4rem;font-size:.82rem;color:var(--ink-soft)}
+  .like-btn{display:inline-flex;align-items:center;gap:.32rem;background:var(--bg-2);border:none;border-radius:999px;padding:.32rem .75rem;cursor:pointer;font-family:inherit;font-size:.82rem;font-weight:700;color:var(--ink-soft);transition:.22s}
+  .like-btn:hover{background:#ece2f7;color:var(--brand-deep)}
+  .like-btn.liked{background:#ffe9d6;color:#c2581a}
+  .like-btn .heart{transition:transform .25s}
+  .like-btn.liked .heart{transform:scale(1.25)}
+  .empty-note{text-align:center;color:var(--ink-soft);padding:2rem;display:none}
+
+  /* 流程 */
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.1rem;counter-reset:step}
+  .step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.3rem 1.1rem;position:relative;box-shadow:var(--shadow-sm);transition:.28s}
+  .step:hover{transform:translateY(-4px);border-color:#d9cbe8}
+  .step .num{
+    counter-increment:step;display:inline-grid;place-items:center;width:36px;height:36px;border-radius:12px;
+    background:linear-gradient(140deg,var(--brand),var(--brand-2));color:#fff;font-weight:800;font-size:.95rem;margin-bottom:.7rem;
+  }
+  .step .num::before{content:"0" counter(step)}
+  .step h3{font-size:1rem;margin-bottom:.35rem}
+  .step p{font-size:.88rem;color:var(--ink-soft)}
+
+  /* 团队 */
+  .team{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem}
+  .person{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;text-align:left;box-shadow:var(--shadow-sm);transition:.28s;cursor:pointer}
+  .person:hover,.person:focus-visible{transform:translateY(-4px);border-color:#d9cbe8;box-shadow:var(--shadow)}
+  .avatar{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:1.25rem;color:#fff;background:linear-gradient(140deg,var(--brand),var(--brand-2));margin-bottom:.8rem}
+  .person h3{font-size:1.05rem}
+  .person .role{color:var(--brand);font-size:.85rem;font-weight:700;margin-bottom:.4rem}
+  .person p{font-size:.88rem;color:var(--ink-soft)}
+  .person .more{display:inline-block;margin-top:.7rem;font-size:.82rem;font-weight:700;color:var(--brand-deep);border-bottom:1.5px solid transparent;transition:.2s}
+  .person:hover .more{border-color:var(--brand-2)}
+
+  /* 数据与资讯 */
+  .split{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,3rem);align-items:start}
+  .news-list{display:flex;flex-direction:column;gap:.9rem}
+  .news{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.15rem;transition:.25s}
+  .news:hover{border-color:#d9cbe8;box-shadow:var(--shadow-sm);transform:translateX(3px)}
+  .news .date{font-size:.78rem;color:var(--brand);font-weight:800;letter-spacing:.05em}
+  .news h3{font-size:1rem;margin:.18rem 0 .28rem}
+  .news p{font-size:.86rem;color:var(--ink-soft)}
+  .quote-box{background:linear-gradient(160deg,var(--brand-deep),#35134f);color:#fff;border-radius:22px;padding:clamp(1.6rem,3.5vw,2.4rem);box-shadow:var(--shadow)}
+  .quote-box .qmark{font-size:2.4rem;line-height:1;color:var(--accent);font-family:Georgia,serif}
+  .quote-box blockquote{font-size:1.05rem;line-height:1.85;margin:.6rem 0 1rem;color:#f1e9fa}
+  .quote-box .who{font-size:.86rem;color:#cbb4e6;font-weight:700}
+  .quote-box .metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin-top:1.4rem;border-top:1px solid rgba(255,255,255,.16);padding-top:1.2rem}
+  .quote-box .metrics b{display:block;font-size:1.25rem;color:#fff}
+  .quote-box .metrics span{font-size:.78rem;color:#c7aede}
+
+  /* FAQ */
+  .faq{max-width:820px;display:flex;flex-direction:column;gap:.7rem}
+  .faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;transition:.25s}
+  .faq details[open]{border-color:#d9cbe8;box-shadow:var(--shadow-sm)}
+  .faq summary{cursor:pointer;list-style:none;font-weight:700;padding:.85rem 0;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary .plus{color:var(--brand);font-size:1.25rem;transition:.25s;flex-shrink:0}
+  .faq details[open] summary .plus{transform:rotate(45deg)}
+  .faq .ans{padding:0 0 1rem;color:var(--ink-soft);font-size:.92rem}
+
+  /* 联系 */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:start}
+  .field{margin-bottom:.9rem}
+  .field label{display:block;font-size:.86rem;font-weight:700;margin-bottom:.3rem;color:var(--ink)}
+  .field input,.field textarea,.field select{
+    width:100%;font-family:inherit;font-size:.92rem;padding:.65rem .8rem;border-radius:11px;
+    border:1.5px solid var(--line);background:#fff;color:var(--ink);transition:.2s;
+  }
+  .field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(178,95,208,.16)}
+  .field textarea{resize:vertical;min-height:96px}
+  .form-note{font-size:.8rem;color:var(--ink-soft);margin-top:.5rem}
+  .ok-msg{display:none;margin-top:.7rem;background:#eaf7ee;color:#1f6b3c;border:1px solid #bfe6cb;border-radius:10px;padding:.6rem .8rem;font-size:.88rem;font-weight:700}
+  .info-block{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow-sm)}
+  .info-block h3{font-size:1.05rem;margin-bottom:.5rem}
+  .info-block p{font-size:.9rem;color:var(--ink-soft);margin-bottom:1rem}
+  .info-row{display:flex;gap:.7rem;align-items:flex-start;margin-bottom:.9rem;font-size:.9rem}
+  .info-row .k{font-weight:700;color:var(--brand-deep);min-width:62px}
+  .copy-btn{background:var(--bg-2);border:none;border-radius:9px;padding:.3rem .6rem;font-size:.76rem;font-weight:700;color:var(--brand-deep);cursor:pointer;font-family:inherit;transition:.2s;margin-left:.35rem}
+  .copy-btn:hover{background:#e3d3f3}
+
+  /* 页脚 */
+  footer.site{background:#1e1429;color:#c9bbda;padding:clamp(2.4rem,4vw,3.6rem) 0 1.4rem;margin-top:1rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+  footer.site .logo{color:#fff}
+  footer.site p{font-size:.86rem;color:#a898bd;margin-top:.7rem;max-width:30em}
+  footer.site h4{color:#fff;font-size:.92rem;margin-bottom:.7rem;letter-spacing:.04em}
+  footer.site ul{list-style:none;display:flex;flex-direction:column;gap:.42rem}
+  footer.site ul a{font-size:.86rem;color:#b6a7c9;transition:.2s}
+  footer.site ul a:hover,footer.site ul a:focus-visible{color:#fff}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8f7fa5}
+
+  /* 回到顶部 & toast & modal */
+  #toTop{
+    position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:14px;border:none;cursor:pointer;
+    background:linear-gradient(140deg,var(--brand),var(--brand-2));color:#fff;font-size:1.15rem;box-shadow:var(--shadow);
+    opacity:0;visibility:hidden;transform:translateY(12px);transition:.3s;z-index:120;
+  }
+  #toTop.show{opacity:1;visibility:visible;transform:translateY(0)}
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#231b2e;color:#fff;
+    padding:.68rem 1.2rem;border-radius:12px;font-size:.88rem;font-weight:700;box-shadow:var(--shadow);
+    opacity:0;visibility:hidden;transition:.3s;z-index:200;max-width:88vw;text-align:center;
+  }
+  .toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(30,20,41,.55);backdrop-filter:blur(3px);
+    display:none;align-items:center;justify-content:center;z-index:300;padding:1rem;
+  }
+  .modal-mask.show{display:flex}
+  .modal{
+    background:#fff;border-radius:20px;max-width:480px;width:100%;padding:1.7rem;box-shadow:0 24px 60px rgba(30,20,41,.4);
+    position:relative;animation:pop .28s ease;
+  }
+  @keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+  .modal h3{font-size:1.2rem;margin-bottom:.2rem}
+  .modal .sub{color:var(--brand);font-size:.84rem;font-weight:700;margin-bottom:.8rem}
+  .modal p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.8rem}
+  .modal .close{position:absolute;right:1rem;top:.9rem;background:var(--bg-2);border:none;width:32px;height:32px;border-radius:9px;cursor:pointer;font-size:1rem;color:var(--ink-soft);transition:.2s;font-family:inherit}
+  .modal .close:hover{background:#e3d3f3;color:var(--brand-deep)}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:2rem}
+    .hero-media{max-width:560px}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .split{grid-template-columns:1fr}
+    .contact-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:768px){
+    body{font-size:15.5px}
+    .menu-toggle{display:block}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:var(--shadow);display:none;padding:.8rem 0;
+    }
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;align-items:stretch;gap:.15rem;padding:0 5%}
+    nav.main a{display:block;padding:.62rem .8rem}
+    .nav-tools .btn-ghost{display:none}
+    .hero-stats{gap:1.4rem}
+    .hero-media .badge{left:6px}
+    .quote-box .metrics{grid-template-columns:1fr 1fr}
+    .foot-grid{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a href="#top" class="logo" aria-label="糖心制片厂传媒首页">
+      <span class="dot" aria-hidden="true">糖</span>糖心制片厂传媒
+    </a>
+    <nav class="main" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services">服务能力</a></li>
+        <li><a href="#works">作品片单</a></li>
+        <li><a href="#process">创作流程</a></li>
+        <li><a href="#team">制作团队</a></li>
+        <li><a href="#insight">品牌观察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">合作洽谈</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <a class="btn btn-primary" href="#contact">预约创作</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker"><i aria-hidden="true"></i>糖心制片厂传媒 · 影像内容创作机构</span>
+        <h1 id="hero-title">让品牌故事<em>被看见</em>，糖心制片厂传媒用影像说真话</h1>
+        <p class="hero-desc">糖心制片厂传媒是一家专注影视内容制作与品牌影像的内容机构。从创意策划、脚本分镜，到现场拍摄与后期调色，我们把每一次合作都当成一部作品来完成，帮助品牌在信息洪流中留下清晰、可信、有温度的表达。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览作品片单</a>
+          <a class="btn btn-ghost" href="#services">了解服务能力</a>
+        </div>
+        <div class="hero-stats">
+          <div class="st"><b>240+</b><span>累计交付影像项目</span></div>
+          <div class="st"><b>38</b><span>长期合作品牌</span></div>
+          <div class="st"><b>16</b><span>行业内容奖项提名</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="糖心制片厂传媒拍摄现场，摄影机与灯光设备正在布置" width="900" height="760" loading="eager">
+        </div>
+        <div class="badge"><span class="ico" aria-hidden="true">▶</span>2026 新片计划已开启</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 服务能力 -->
+  <section class="block alt-bg" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Services</span>
+        <h2 id="services-title">糖心制片厂传媒的四项核心能力</h2>
+        <p>我们不只拍画面，也经营内容的结构与节奏。糖心制片厂传媒把策划、拍摄、后期和传播放在同一张桌子上讨论，让影像从诞生那一刻就带着清晰的目标。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">◆</div>
+          <h3>品牌影像策划</h3>
+          <p>从品牌定位出发梳理叙事线索，完成脚本、分镜与拍摄方案。糖心制片厂传媒习惯先问清「为什么拍」，再决定「怎么拍」，避免影像成为漂亮却空洞的壳。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>影视短片制作</h3>
+          <p>覆盖剧情短片、人物纪录片、产品概念片等类型。糖心制片厂传媒的摄制组以中小型精锐团队为主，机动灵活，能在有限周期内保证画面质感与叙事完整度。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✎</div>
+          <h3>后期与声音设计</h3>
+          <p>剪辑、调色、混音、字幕包装一体化交付。我们相信声音是影像的另一半，糖心制片厂传媒为每条片子单独设计声音层次，让情绪落在正确的位置上。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">↗</div>
+          <h3>内容分发支持</h3>
+          <p>根据平台特性输出横版、竖版与多时长版本，配合封面与文案建议。糖心制片厂传媒关注作品上线后的真实反馈，并据此迭代下一轮内容。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品片单 + 筛选 + 点赞 -->
+  <section class="block" id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Selected Works</span>
+        <h2 id="works-title">糖心制片厂传媒作品片单</h2>
+        <p>以下为糖心制片厂传媒近年部分代表项目，按类型筛选可快速查看。点击右侧爱心可为喜欢的作品留下一次记录。</p>
+      </div>
+      <div class="filters" role="group" aria-label="作品类型筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="brand">品牌影像</button>
+        <button class="chip" data-filter="doc">人物纪录</button>
+        <button class="chip" data-filter="short">剧情短片</button>
+        <button class="chip" data-filter="product">产品概念</button>
+      </div>
+      <div class="works" id="worksGrid">
+        <article class="work" data-cat="brand">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="糖心制片厂传媒品牌影像项目《城市清晨》拍摄画面" width="800" height="500" loading="lazy">
+            <span class="tag">品牌影像</span>
+          </div>
+          <div class="body">
+            <h3>《城市清晨》品牌形象片</h3>
+            <p>以一座城市醒来的一小时为线索，讲述本地生活品牌与街坊之间的日常关系，全片采用自然光拍摄。</p>
+            <div class="meta">
+              <span>2026 · 4分12秒</span>
+              <button class="like-btn" data-likes="128" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="num">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="doc">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70" alt="糖心制片厂传媒人物纪录项目《手艺人》中的相机与工作台" width="800" height="500" loading="lazy">
+            <span class="tag">人物纪录</span>
+          </div>
+          <div class="body">
+            <h3>《手艺人》系列纪录短片</h3>
+            <p>跟拍三位手作匠人一整年，记录他们与材料、时间相处的方式。糖心制片厂传媒以克制的镜头保留生活原貌。</p>
+            <div class="meta">
+              <span>2026 · 3集</span>
+              <button class="like-btn" data-likes="96" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="num">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="short">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="糖心制片厂传媒剧情短片《回信》的影院放映场景" width="800" height="500" loading="lazy">
+            <span class="tag">剧情短片</span>
+          </div>
+          <div class="body">
+            <h3>《回信》剧情短片</h3>
+            <p>一封迟到二十年的信，让两代人在旧车站重逢。糖心制片厂传媒以细腻的场面调度完成情绪递进。</p>
+            <div class="meta">
+              <span>2026 · 18分钟</span>
+              <button class="like-btn" data-likes="214" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="num">214</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="product">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=70" alt="糖心制片厂传媒产品概念片《光的容器》中的相机产品特写" width="800" height="500" loading="lazy">
+            <span class="tag">产品概念</span>
+          </div>
+          <div class="body">
+            <h3>《光的容器》产品概念片</h3>
+            <p>用微距与高速摄影拆解一件日常器物的制造过程，让产品的工艺细节成为主角。糖心制片厂传媒完成全案制作。</p>
+            <div class="meta">
+              <span>2026 · 90秒</span>
+              <button class="like-btn" data-likes="173" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="num">173</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="brand">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=800&q=70" alt="糖心制片厂传媒品牌影像项目《一公里的春天》街景拍摄" width="800" height="500" loading="lazy">
+            <span class="tag">品牌影像</span>
+          </div>
+          <div class="body">
+            <h3>《一公里的春天》社区影像</h3>
+            <p>围绕一条老街道的四季变化展开，糖心制片厂传媒用固定机位与长镜头记录社区商业的烟火气。</p>
+            <div class="meta">
+              <span>2026 · 6分钟</span>
+              <button class="like-btn" data-likes="87" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="num">87</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="doc">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="糖心制片厂传媒人物纪录项目《夜航者》中的夜班工作场景" width="800" height="500" loading="lazy">
+            <span class="tag">人物纪录</span>
+          </div>
+          <div class="body">
+            <h3>《夜航者》人物纪实</h3>
+            <p>记录城市夜班工作者的一整夜，糖心制片厂传媒在低照度环境下完成高感光拍摄与同期声采集。</p>
+            <div class="meta">
+              <span>2026 · 22分钟</span>
+              <button class="like-btn" data-likes="142" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="num">142</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">该分类下暂时没有作品，欢迎换个类型看看。</p>
+    </div>
+  </section>
+
+  <!-- 创作流程 -->
+  <section class="block alt-bg" id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Workflow</span>
+        <h2 id="process-title">糖心制片厂传媒如何完成一条片子</h2>
+        <p>流程不是限制，而是让创意落地的轨道。糖心制片厂传媒把每个项目拆成五个可确认的节点，让合作方在每一步都清楚进展与方向。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num" aria-hidden="true"></div>
+          <h3>需求沟通</h3>
+          <p>了解品牌阶段目标、受众画像与使用场景，确认影片时长、投放平台与预算区间，形成一页纸的合作共识。</p>
+        </div>
+        <div class="step">
+          <div class="num" aria-hidden="true"></div>
+          <h3>创意策划</h3>
+          <p>糖心制片厂传媒输出创意阐述、脚本与分镜草图，并进行一次完整提案，把叙事逻辑与视觉风格先对齐。</p>
+        </div>
+        <div class="step">
+          <div class="num" aria-hidden="true"></div>
+          <h3>筹备与拍摄</h3>
+          <p>完成场地勘景、演员与设备统筹，制定拍摄日程。糖心制片厂传媒坚持拍摄前完成技术预演，减少现场不确定性。</p>
+        </div>
+        <div class="step">
+          <div class="num" aria-hidden="true"></div>
+          <h3>后期制作</h3>
+          <p>粗剪、精剪、调色、混音与字幕包装分阶段确认，每一版修改都附带说明，避免反复沟通消耗。</p>
+        </div>
+        <div class="step">
+          <div class="num" aria-hidden="true"></div>
+          <h3>交付与复盘</h3>
+          <p>按平台规范输出多版本成片与封面素材，上线后汇总播放与反馈数据，作为下一轮内容创作的依据。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 团队 -->
+  <section class="block" id="team" aria-labelledby="team-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Team</span>
+        <h2 id="team-title">糖心制片厂传媒的制作团队</h2>
+        <p>糖心制片厂传媒由导演、摄影、剪辑与策划组成核心班底，成员多来自纪录片与广告制作一线。点击人物卡片可查看详细介绍。</p>
+      </div>
+      <div class="team">
+        <article class="person" tabindex="0" role="button" data-name="林知远" data-role="联合创始人 / 导演" data-bio="毕业于影视摄影专业，擅长在有限场景中调度人物情绪，主导糖心制片厂传媒多部品牌影像与剧情短片创作，作品曾入围多个青年影像展。">
+          <div class="avatar" aria-hidden="true">林</div>
+          <h3>林知远</h3>
+          <div class="role">联合创始人 / 导演</div>
+          <p>擅长在有限场景中调度人物情绪，主导糖心制片厂传媒多部品牌影像创作。</p>
+          <span class="more">查看介绍 →</span>
+        </article>
+        <article class="person" tabindex="0" role="button" data-name="苏黎" data-role="制片人" data-bio="负责项目统筹与资源协调，拥有多年跨地域拍摄经验，擅长在紧凑周期内平衡预算、进度与创作质量，是糖心制片厂传媒项目落地的关键角色。">
+          <div class="avatar" aria-hidden="true">苏</div>
+          <h3>苏黎</h3>
+          <div class="role">制片人</div>
+          <p>统筹项目资源与拍摄进度，让糖心制片厂传媒的每个项目按时、按质交付。</p>
+          <span class="more">查看介绍 →</span>
+        </article>
+        <article class="person" tabindex="0" role="button" data-name="陈默" data-role="摄影指导" data-bio="专注于自然光与低照度影像，擅长用镜头语言构建空间关系。陈默在糖心制片厂传媒负责多部纪录与产品概念片的摄影方案设计。">
+          <div class="avatar" aria-hidden="true">陈</div>
+          <h3>陈默</h3>
+          <div class="role">摄影指导</div>
+          <p>专注自然光与低照度影像，用镜头构建空间关系，形成糖心制片厂传媒的视觉基调。</p>
+          <span class="more">查看介绍 →</span>
+        </article>
+        <article class="person" tabindex="0" role="button" data-name="何一" data-role="剪辑与调色" data-bio="负责糖心制片厂传媒后期环节，擅长通过节奏与色彩控制叙事情绪，让素材在剪辑台上重新生长，形成完整的观感。">
+          <div class="avatar" aria-hidden="true">何</div>
+          <h3>何一</h3>
+          <div class="role">剪辑与调色</div>
+          <p>以节奏与色彩控制情绪走向，负责糖心制片厂传媒的后期叙事与画面质感。</p>
+          <span class="more">查看介绍 →</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌观察 + 引言 -->
+  <section class="block alt-bg" id="insight" aria-labelledby="insight-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Insight</span>
+        <h2 id="insight-title">糖心制片厂传媒的品牌观察</h2>
+        <p>关于影像创作与内容传播的行业记录，来自糖心制片厂传媒团队的一线实践与思考。</p>
+      </div>
+      <div class="split">
+        <div class="news-list">
+          <article class="news">
+            <div class="date">2026 / 11 / 18</div>
+            <h3>AI 辅助剪辑进入常规流程，创作者更需要判断力</h3>
+            <p>糖心制片厂传媒在近期的多个项目中引入智能粗剪工具，素材筛选效率显著提升，但团队认为真正的价值仍在于剪辑师对情绪节奏的判断，工具只是把时间还给了创作。</p>
+          </article>
+          <article class="news">
+            <div class="date">2026 / 10 / 09</div>
+            <h3>品牌短片时长正在变短，但信息密度在上升</h3>
+            <p>糖心制片厂传媒观察到，越来越多的品牌方开始要求 60 秒内完成完整的叙事闭环。这意味着策划阶段必须更早确定核心表达，把每一秒都用在推动情绪上。</p>
+          </article>
+          <article class="news">
+            <div class="date">2026 / 08 / 27</div>
+            <h3>在地叙事成为区域品牌影像的常见选择</h3>
+            <p>糖心制片厂传媒在华东多个城市完成社区影像项目，发现本地化的生活细节比宏大的品牌口号更容易建立信任，真实的人与场景本身就是最好的内容。</p>
+          </article>
+          <article class="news">
+            <div class="date">2026 / 07 / 15</div>
+            <h3>团队发布低照度拍摄手册，分享夜景创作经验</h3>
+            <p>基于《夜航者》等项目积累，糖心制片厂传媒整理了一份面向内部创作的夜景拍摄参考，涵盖设备选型、现场布光与同期声采集方法，并逐步开放给合作方交流使用。</p>
+          </article>
+        </div>
+        <aside>
+          <div class="quote-box">
+            <div class="qmark" aria-hidden="true">“</div>
+            <blockquote>糖心制片厂传媒一直相信，好影像不只让人看见，更让人愿意相信。我们愿意多花时间在前期沟通，把真实的情绪留在画面里。</blockquote>
+            <div class="who">林知远 · 联合创始人 / 导演</div>
+            <div class="metrics">
+              <div><b>240+</b><span>交付影像项目</span></div>
+              <div><b>38</b><span>长期合作品牌</span></div>
+              <div><b>16</b><span>奖项提名</span></div>
+              <div><b>9年</b><span>团队创作经验</span></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">与糖心制片厂传媒合作的常见问题</h2>
+        <p>合作前常被问到的问题整理如下，若仍有疑问，可通过页面底部的方式联系糖心制片厂传媒。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>一条品牌影像从策划到交付一般需要多久？<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="ans">常规品牌形象片约需 4 至 6 周，包含策划、筹备、拍摄与后期；如果涉及多地拍摄或复杂特效，周期会相应延长。糖心制片厂传媒会在提案阶段给出明确的时间表，并在每个节点同步进度。</div>
+        </details>
+        <details>
+          <summary>预算有限的情况下还能合作吗？<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="ans">可以。糖心制片厂传媒会根据预算调整制作方案，例如缩减场景数量、采用更精简的摄制组配置，或聚焦单一核心叙事。我们更愿意在有限条件下做出完整作品，而不是勉强铺开导致质量分散。</div>
+        </details>
+        <details>
+          <summary>是否支持异地拍摄？<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="ans">支持。糖心制片厂传媒具备跨地区执行经验，可协调当地场地、演员与设备资源，并安排核心成员到场把控创作质量，异地项目同样按照五节点流程推进。</div>
+        </details>
+        <details>
+          <summary>成片的版权归属如何约定？<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="ans">双方会在合同中对成片使用范围、修改次数与署名方式进行明确约定。糖心制片厂传媒在获得授权后，可能将作品用于团队作品集展示，具体以合同条款为准。</div>
+        </details>
+        <details>
+          <summary>可以只做后期剪辑与调色吗？<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="ans">可以。糖心制片厂传媒承接纯后期项目，包括素材整理、粗剪精剪、调色、混音与字幕包装。合作方提供原始素材与创作意图说明后，我们会先给出一版风格测试再进入正式制作。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section class="block alt-bg" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Contact</span>
+        <h2 id="contact-title">与糖心制片厂传媒聊聊你的故事</h2>
+        <p>告诉我们你想表达什么，剩下的交给糖心制片厂传媒。填写下方信息或直接来信，我们通常在两个工作日内回复。</p>
+      </div>
+      <div class="contact-grid">
+        <form id="contactForm" novalidate>
+          <div class="field">
+            <label for="cname">称呼</label>
+            <input type="text" id="cname" name="name" placeholder="怎么称呼你" required>
+          </div>
+          <div class="field">
+            <label for="ctype">合作类型</label>
+            <select id="ctype" name="type">
+              <option>品牌影像</option>
+              <option>人物纪录</option>
+              <option>剧情短片</option>
+              <option>产品概念片</option>
+              <option>仅后期制作</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cmsg">项目简述</label>
+            <textarea id="cmsg" name="message" placeholder="简单说说项目背景、期望时长与大概时间安排"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">提交合作意向</button>
+          <p class="form-note">提交后页面将即时给出反馈，本表单为前端演示，不会真实发送。</p>
+          <div class="ok-msg" id="okMsg" role="status">已收到你的合作意向，糖心制片厂传媒会尽快与你联系。</div>
+        </form>
+        <div class="info-block">
+          <h3>糖心制片厂传媒 · 创作联络</h3>
+          <p>工作时间为周一至周五 10:00–19:00，节假日期间邮件照常接收。</p>
+          <div class="info-row"><span class="k">邮箱</span><span>hello@tangxin-studio.example<button class="copy-btn" data-copy="hello@tangxin-studio.example">复制</button></span></div>
+          <div class="info-row"><span class="k">电话</span><span>021-8000-6677<button class="copy-btn" data-copy="021-8000-6677">复制</button></span></div>
+          <div class="info-row"><span class="k">地址</span><span>上海市静安区影像创意园 B 栋 3 层</span></div>
+          <div class="info-row"><span class="k">预约</span><span>到访请提前一天联系，糖心制片厂传媒会安排制片对接</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="#top" class="logo"><span class="dot" aria-hidden="true">糖</span>糖心制片厂传媒</a>
+        <p>糖心制片厂传媒专注影视内容制作与品牌影像创作，用专业流程与真诚叙事，帮助品牌留下值得被记住的影像。</p>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <ul>
+          <li><a href="#services">品牌影像策划</a></li>
+          <li><a href="#services">影视短片制作</a></li>
+          <li><a href="#services">后期与声音设计</a></li>
+          <li><a href="#services">内容分发支持</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解</h4>
+        <ul>
+          <li><a href="#works">作品片单</a></li>
+          <li><a href="#team">制作团队</a></li>
+          <li><a href="#insight">品牌观察</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联络</h4>
+        <ul>
+          <li><a href="#contact">合作洽谈</a></li>
+          <li><a href="mailto:hello@tangxin-studio.example">hello@tangxin-studio.example</a></li>
+          <li><a href="tel:02180006677">021-8000-6677</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 糖心制片厂传媒 · 保留所有权利</span>
+      <span>糖心制片厂传媒 · 影视内容制作与品牌影像创作</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="memberModal" role="dialog" aria-modal="true" aria-labelledby="memberName">
+  <div class="modal">
+    <button class="close" id="memberClose" aria-label="关闭">✕</button>
+    <h3 id="memberName">团队成员</h3>
+    <div class="sub" id="memberRole"></div>
+    <p id="memberBio"></p>
+    <p style="font-size:.84rem;color:var(--ink-soft)">如需与糖心制片厂传媒该成员沟通项目细节，可通过 <a href="#contact" style="color:var(--brand);font-weight:700">合作洽谈</a> 提交需求。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('siteNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 作品筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var works = document.querySelectorAll('.work');
+  var emptyNote = document.getElementById('emptyNote');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      works.forEach(function(w){
+        var match = (f === 'all') || (w.getAttribute('data-cat') === f);
+        w.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      emptyNote.style.display = visible ? 'none' : 'block';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? (base + 1) : base;
+    });
+  });
+
+  /* 复制 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || '';
+      var done = function(){ showToast('已复制：' + text); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){ fallbackCopy(text, done); });
+      } else {
+        fallbackCopy(text, done);
+      }
+    });
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch(e){}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* 团队成员弹窗 */
+  var modal = document.getElementById('memberModal');
+  var mName = document.getElementById('memberName');
+  var mRole = document.getElementById('memberRole');
+  var mBio = document.getElementById('memberBio');
+  var mClose = document.getElementById('memberClose');
+  var lastFocus = null;
+  function openMember(card){
+    lastFocus = card;
+    mName.textContent = card.getAttribute('data-name');
+    mRole.textContent = card.getAttribute('data-role');
+    mBio.textContent = card.getAttribute('data-bio');
+    modal.classList.add('show');
+    mClose.focus();
+  }
+  document.querySelectorAll('.person').forEach(function(card){
+    card.addEventListener('click', function(){ openMember(card); });
+    card.addEventListener('keydown', function(e){
+      if(e.key === 'Enter' || e.key === ' '){
+        e.preventDefault();
+        openMember(card);
+      }
+    });
+  });
+  function closeModal(){
+    modal.classList.remove('show');
+    if(lastFocus) lastFocus.focus();
+  }
+  mClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+
+  /* 表单前端反馈 */
+  var form = document.getElementById('contactForm');
+  var okMsg = document.getElementById('okMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cname').value.trim();
+    if(!name){
+      showToast('请先填写你的称呼');
+      document.getElementById('cname').focus();
+      return;
+    }
+    okMsg.style.display = 'block';
+    form.reset();
+    showToast('合作意向已提交，感谢你的信任');
+    setTimeout(function(){ okMsg.style.display = 'none'; }, 6000);
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
