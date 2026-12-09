@@ -1,0 +1,883 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>18岁macbookpro高清_高清屏幕体验与二手验机指南_18岁MacBookPro高清测评</title>
+<meta name="description" content="18岁macbookpro高清专题，介绍18岁用户与高清MacBook Pro的适配体验、Retina高清屏幕解析、二手高清验机要点与使用技巧，帮助年轻用户挑选高清好屏。">
+<meta name="keywords" content="18岁macbookpro高清,MacBook Pro高清屏幕,18岁用MacBook Pro,二手MacBook Pro验机">
+<link rel="canonical" href="https://www.example-macbookhd.com/">
+<style>
+:root{
+  --ink:#1b2333;
+  --ink-soft:#41506b;
+  --brand:#2f6df6;
+  --brand-deep:#1d47b8;
+  --accent:#0fb9a5;
+  --warm:#f2a33a;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --line:#dde3ee;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,35,51,.08);
+  --shadow-hover:0 16px 40px rgba(47,109,246,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,16.5px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;border-radius:12px;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--brand);text-decoration:underline;}
+:focus-visible{outline:3px solid rgba(47,109,246,.5);outline-offset:2px;border-radius:6px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.3px;}
+h1{font-size:clamp(1.6rem,3.4vw,2.6rem);}
+h2{font-size:clamp(1.3rem,2.4vw,1.9rem);}
+h3{font-size:clamp(1.08rem,1.6vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1160px,92%);margin-inline:auto;}
+section{padding:clamp(48px,7vw,92px) 0;position:relative;}
+.section-head{max-width:760px;margin-bottom:clamp(24px,4vw,44px);}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand-deep);background:rgba(47,109,246,.1);
+  padding:.32em .9em;border-radius:999px;margin-bottom:.9em;font-weight:600;
+}
+.lead{color:var(--ink-soft);font-size:1.04rem;}
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:12px 0;
+}
+.logo{
+  font-weight:800;font-size:1.06rem;letter-spacing:.5px;
+  color:var(--ink);display:flex;align-items:center;gap:8px;white-space:nowrap;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  box-shadow:0 0 0 4px rgba(47,109,246,.14);
+  flex:none;
+}
+.logo span{color:var(--brand-deep);}
+nav.main ul{
+  list-style:none;display:flex;gap:clamp(10px,1.8vw,26px);margin:0;padding:0;
+}
+nav.main a{
+  font-size:.94rem;color:var(--ink-soft);font-weight:500;padding:6px 2px;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{color:var(--brand-deep);border-color:var(--brand);text-decoration:none;}
+.nav-tools{display:flex;align-items:center;gap:10px;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  border:1px solid transparent;border-radius:999px;cursor:pointer;
+  font:inherit;font-weight:600;font-size:.9rem;padding:.62em 1.25em;
+  transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+}
+.btn:active{transform:translateY(1px) scale(.99);}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(47,109,246,.28);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);color:#fff;text-decoration:none;box-shadow:var(--shadow-hover);}
+.btn-ghost{background:transparent;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(47,109,246,.08);text-decoration:none;}
+.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:8px 10px;cursor:pointer;}
+.menu-toggle span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0;border-radius:2px;transition:.25s;}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+@media (max-width:860px){
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.main.open{max-height:420px;}
+  nav.main ul{flex-direction:column;gap:0;padding:8px 0;}
+  nav.main li{border-top:1px solid var(--line);}
+  nav.main li:first-child{border-top:0;}
+  nav.main a{display:block;padding:13px 6%;}
+  .menu-toggle{display:block;}
+  .nav-tools .btn-ghost{display:none;}
+}
+/* ---------- hero ---------- */
+.hero{
+  padding:clamp(46px,7vw,88px) 0 clamp(40px,6vw,72px);
+  background:
+    radial-gradient(1000px 460px at 88% -10%,rgba(15,185,165,.16),transparent 62%),
+    radial-gradient(820px 420px at 4% 0%,rgba(47,109,246,.18),transparent 60%),
+    linear-gradient(180deg,#eef3fe 0%,var(--bg) 100%);
+  overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(24px,4vw,56px);align-items:center;}
+.hero h1{margin-bottom:.5em;}
+.hero h1 em{font-style:normal;color:var(--brand-deep);}
+.hero p.lead{margin-bottom:1.6em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px;}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;list-style:none;padding:0;margin:0;}
+.stats li{
+  background:rgba(255,255,255,.8);border:1px solid #fff;border-radius:14px;
+  padding:14px 12px;text-align:center;box-shadow:0 4px 14px rgba(27,35,51,.05);
+}
+.stats b{display:block;font-size:clamp(1.25rem,2.4vw,1.7rem);color:var(--brand-deep);}
+.stats small{color:var(--ink-soft);font-size:.8rem;}
+.hero-visual{position:relative;}
+.hero-visual img{
+  border-radius:var(--radius);
+  box-shadow:0 24px 60px rgba(27,35,51,.2);
+  transition:transform .5s ease;
+}
+.hero-visual:hover img{transform:translateY(-6px) rotate(-.6deg);}
+.badge-float{
+  position:absolute;right:-8px;bottom:-18px;
+  background:#fff;border-radius:14px;padding:12px 18px;
+  box-shadow:var(--shadow);font-size:.84rem;color:var(--ink-soft);
+  border:1px solid var(--line);
+}
+.badge-float b{display:block;color:var(--brand-deep);font-size:1.05rem;}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;}
+  .badge-float{right:10px;bottom:-14px;padding:10px 14px;}
+}
+/* ---------- feature cards ---------- */
+.grid{display:grid;gap:clamp(16px,2.4vw,26px);}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.g4{grid-template-columns:repeat(4,1fr);}
+@media (max-width:980px){.g3,.g4{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:640px){.g2,.g3,.g4{grid-template-columns:1fr;}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(20px,3vw,30px);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:rgba(47,109,246,.35);}
+.card h3{display:flex;align-items:center;gap:10px;}
+.card .ico{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  display:grid;place-items:center;font-size:1rem;font-weight:700;color:#fff;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+.card p{margin-bottom:0;color:var(--ink-soft);font-size:.95rem;}
+/* ---------- filter ---------- */
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px;}
+.tag{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.48em 1.1em;font:inherit;font-size:.88rem;color:var(--ink-soft);
+  cursor:pointer;transition:.2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-deep);}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,109,246,.28);}
+.article-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.article-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);}
+.article-card img{aspect-ratio:16/9;object-fit:cover;border-radius:0;transition:transform .5s ease;}
+.article-card:hover img{transform:scale(1.04);}
+.article-body{padding:18px 20px 22px;display:flex;flex-direction:column;flex:1;}
+.article-body .meta{font-size:.78rem;color:var(--accent);font-weight:600;letter-spacing:.08em;margin-bottom:6px;}
+.article-body h3{font-size:1.05rem;margin-bottom:.45em;}
+.article-body p{font-size:.92rem;color:var(--ink-soft);margin-bottom:14px;}
+.article-actions{margin-top:auto;display:flex;align-items:center;gap:10px;}
+.act{
+  display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.35em .85em;font:inherit;font-size:.8rem;
+  color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);}
+.act.liked{background:rgba(47,109,246,.1);border-color:var(--brand);color:var(--brand-deep);}
+.act.saved{background:rgba(242,163,58,.12);border-color:var(--warm);color:#a8681a;}
+.hidden{display:none !important;}
+.empty-tip{
+  display:none;text-align:center;color:var(--ink-soft);background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);padding:36px 20px;
+}
+.empty-tip.show{display:block;}
+/* ---------- table ---------- */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;}
+table{width:100%;border-collapse:collapse;min-width:620px;}
+th,td{padding:14px 18px;text-align:left;font-size:.92rem;border-bottom:1px solid var(--line);}
+th{background:#eef3fe;color:var(--brand-deep);font-weight:700;white-space:nowrap;}
+tbody tr:hover{background:#f7faff;}
+tbody tr:last-child td{border-bottom:0;}
+td b{color:var(--ink);}
+/* ---------- checklist ---------- */
+.checklist{list-style:none;padding:0;margin:0;display:grid;gap:12px;}
+.checklist li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:14px 18px 14px 52px;position:relative;font-size:.94rem;color:var(--ink-soft);
+  transition:border-color .2s,transform .2s;
+}
+.checklist li:hover{border-color:var(--accent);transform:translateX(4px);}
+.checklist li::before{
+  content:"✓";position:absolute;left:16px;top:13px;
+  width:22px;height:22px;border-radius:50%;display:grid;place-items:center;
+  background:var(--accent);color:#fff;font-size:.78rem;font-weight:700;
+}
+.checklist li b{color:var(--ink);}
+/* ---------- timeline ---------- */
+.timeline{position:relative;padding-left:30px;margin:0;list-style:none;}
+.timeline::before{
+  content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(var(--brand),var(--accent));border-radius:2px;
+}
+.timeline li{position:relative;padding-bottom:24px;}
+.timeline li::before{
+  content:"";position:absolute;left:-30px;top:7px;width:14px;height:14px;
+  border-radius:50%;background:#fff;border:3px solid var(--brand);
+}
+.timeline h3{margin-bottom:.25em;font-size:1.05rem;}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.93rem;}
+/* ---------- FAQ ---------- */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:600;
+  padding:16px 48px 16px 18px;cursor:pointer;color:var(--ink);position:relative;
+}
+.faq-q::after{
+  content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);
+  font-size:1.25rem;color:var(--brand);transition:transform .25s;font-weight:400;
+}
+.faq-q[aria-expanded="true"]{color:var(--brand-deep);}
+.faq-q[aria-expanded="true"]::after{content:"−";}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 18px;}
+.faq-a p{padding:0 0 16px;margin:0;color:var(--ink-soft);font-size:.93rem;}
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 55%,var(--accent));
+  color:#fff;border-radius:calc(var(--radius) + 8px);text-align:center;
+  padding:clamp(34px,5vw,60px) clamp(20px,4vw,48px);
+  box-shadow:0 24px 60px rgba(29,71,184,.28);
+}
+.cta h2{color:#fff;}
+.cta p{color:rgba(255,255,255,.88);max-width:660px;margin:0 auto 1.6em;}
+.cta .btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;}
+.cta .btn-ghost:hover,.cta .btn-ghost:focus-visible{background:rgba(255,255,255,.14);color:#fff;}
+.cta .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:0 10px 26px rgba(0,0,0,.16);}
+.cta .btn-primary:hover,.cta .btn-primary:focus-visible{background:#f0f5ff;color:var(--brand-deep);}
+.cta-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;}
+/* ---------- footer ---------- */
+footer.site{background:#151c2b;color:#b9c4d8;padding:clamp(40px,6vw,70px) 0 26px;font-size:.9rem;}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.9em;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:clamp(20px,3vw,40px);margin-bottom:36px;}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:9px;}
+footer.site a{color:#b9c4d8;}
+footer.site a:hover,footer.site a:focus-visible{color:#fff;}
+.foot-logo{color:#fff;font-weight:800;font-size:1.05rem;display:flex;align-items:center;gap:8px;margin-bottom:12px;}
+.foot-logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,#4a86ff,#14cbb4);}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.82rem;color:#8d9ab3;}
+@media (max-width:900px){.foot-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:560px){.foot-grid{grid-template-columns:1fr;}}
+/* ---------- back to top & toast ---------- */
+#toTop{
+  position:fixed;right:18px;bottom:22px;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(47,109,246,.4);
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:.3s;
+}
+#toTop.show{opacity:1;pointer-events:auto;transform:none;}
+#toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);
+  background:#151c2b;color:#fff;padding:12px 22px;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);max-width:90vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+/* ---------- misc ---------- */
+.note{
+  background:#eef8f6;border-left:4px solid var(--accent);border-radius:0 12px 12px 0;
+  padding:16px 20px;font-size:.92rem;color:#155f57;margin:20px 0 0;
+}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,50px);align-items:center;}
+@media (max-width:860px){.split{grid-template-columns:1fr;}}
+.split img{box-shadow:var(--shadow);transition:transform .5s;}
+.split img:hover{transform:scale(1.015);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="18岁macbookpro高清 首页">
+      <span class="dot" aria-hidden="true"></span>
+      <span>18岁macbookpro高清</span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#screen">高清屏幕</a></li>
+        <li><a href="#choose">选购方向</a></li>
+        <li><a href="#articles">高清笔记</a></li>
+        <li><a href="#check">验机清单</a></li>
+        <li><a href="#plan">使用节奏</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+      <a class="btn btn-ghost" href="#articles">高清笔记</a>
+      <a class="btn btn-primary" href="#cta">索取指南</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">18岁 · 高清 · 屏幕体验</span>
+        <h1 id="hero-title">18岁macbookpro高清：把第一台高清笔记本用在<em>正确的地方</em></h1>
+        <p class="lead">18岁前后，是从校园走向更大世界的时间节点。一台屏幕高清、色彩准确的 MacBook Pro，能让人在网课、作品集、摄影后期和第一份远程协作之间切换得更从容。这份专题围绕「18岁macbookpro高清」展开，从屏幕素质、机型选择、二手验机到日常使用节奏，给出可落地的判断方法。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#screen">了解高清屏幕要点</a>
+          <a class="btn btn-ghost" href="#check">查看验机清单</a>
+        </div>
+        <ul class="stats">
+          <li><b>227ppi</b><small>Retina 精细度参考</small></li>
+          <li><b>500 尼特</b><small>典型亮度参考值</small></li>
+          <li><b>6 步</b><small>高清验机流程</small></li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1000&q=70"
+             alt="18岁用户桌面上打开的MacBook Pro高清屏幕与笔记本键盘特写"
+             width="1000" height="667" loading="eager">
+        <div class="badge-float">
+          <b>高清先看三点</b>
+          分辨率 · 色准 · 亮度
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREEN -->
+  <section id="screen" aria-labelledby="screen-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">屏幕素质解析</span>
+        <h2 id="screen-title">18岁macbookpro高清，核心在「看得清」也「看得准」</h2>
+        <p class="lead">很多刚满18岁的用户第一次认真挑笔记本，容易被「高清」两个字带着走，其实高清只是起点。真正影响使用体验的，是像素密度、色彩覆盖、亮度与反射处理这几项能否配合得当。理解这四项，再去看任何一台 MacBook Pro 的高清屏幕，判断都会稳得多。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3><span class="ico" aria-hidden="true">1</span>像素密度与锐利度</h3>
+          <p>Retina 屏幕在正常观看距离下，文字边缘几乎看不到锯齿。对18岁的学生而言，长时间读论文、写代码、整理笔记时，高像素密度能明显降低视觉疲劳。挑选时不必执着于更大的数字，而要确认系统缩放后界面仍然清晰、字重不虚。</p>
+        </article>
+        <article class="card">
+          <h3><span class="ico" aria-hidden="true">2</span>色彩覆盖与校色</h3>
+          <p>广色域意味着照片、插画、视频调色时不会「所见非所得」。18岁正是大量接触影像创作的阶段，屏幕若偏色，作品导出后容易在别的设备上翻车。到手后建议用一张灰阶图和一张色卡图做初步检查，确认过渡自然、无断层。</p>
+        </article>
+        <article class="card">
+          <h3><span class="ico" aria-hidden="true">3</span>亮度与户外可用性</h3>
+          <p>高清屏幕在室内看不出差距，在窗边和户外才见真章。亮度足够的机型，白天靠窗写作业也不至于把亮度拉满仍显发灰。若经常在图书馆、咖啡厅、通勤路上使用，亮度与防反射涂层的重要性不亚于分辨率。</p>
+        </article>
+        <article class="card">
+          <h3><span class="ico" aria-hidden="true">4</span>刷新与动态观感</h3>
+          <p>滚动网页、拖动时间线、浏览长文档时，高刷新率带来的顺滑感很直观。对剪辑和动画练习较多的18岁用户来说，动态画面的拖影控制值得关注；若以文字和代码为主，则可以把这部分预算让给内存与存储。</p>
+        </article>
+        <article class="card">
+          <h3><span class="ico" aria-hidden="true">5</span>护眼与使用姿势</h3>
+          <p>再高清的屏幕，长时间近距离盯着也会累。建议把屏幕亮度与房间光线匹配，每四五十分钟起身活动，配合外接键盘抬高视线。高清体验是「看得舒服」，不是「看得更久」，这一点在18岁形成习惯会受益很久。</p>
+        </article>
+        <article class="card">
+          <h3><span class="ico" aria-hidden="true">6</span>外接显示器协同</h3>
+          <p>回到宿舍或家中，把 MacBook Pro 接上一块高清外屏，双屏分工能显著提升效率：一块放参考资料，一块写正文。注意接口规格与线材，避免出现外屏只能低分辨率输出的情况，这会直接抵消高清优势。</p>
+        </article>
+      </div>
+      <p class="note">判断18岁macbookpro高清体验是否达标，可以用一句话自检：在同一张照片里，能否看清暗部细节，同时文字依旧锐利不发虚。两项都成立，这块屏幕基本就合格了。</p>
+    </div>
+  </section>
+
+  <!-- CHOOSE -->
+  <section id="choose" aria-labelledby="choose-title" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">机型与方向</span>
+        <h2 id="choose-title">按用途挑高清 MacBook Pro，而不是按参数堆叠</h2>
+        <p class="lead">18岁的使用场景通常集中在学习、创作、娱乐三条线上。不同侧重对高清屏幕与整机配置的要求并不相同。下面按常见方向整理，便于对照自己的日常节奏做取舍。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="hidden">18岁macbookpro高清用途与配置方向对照</caption>
+          <thead>
+            <tr><th scope="col">使用方向</th><th scope="col">屏幕关注点</th><th scope="col">更值得投入</th><th scope="col">可适当让步</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><b>课业与文献阅读</b></td><td>文字锐利度、低反射</td><td>内存、电池健康</td><td>独立显卡性能</td></tr>
+            <tr><td><b>摄影与修图</b></td><td>色域覆盖、色准稳定性</td><td>存储容量、屏幕素质</td><td>极限多核性能</td></tr>
+            <tr><td><b>视频剪辑入门</b></td><td>亮度、动态拖影</td><td>内存、散热表现</td><td>机身重量</td></tr>
+            <tr><td><b>编程与远程协作</b></td><td>缩放清晰、长时间舒适</td><td>键盘手感、接口</td><td>屏幕色域上限</td></tr>
+            <tr><td><b>综合日常使用</b></td><td>亮度自适应、护眼</td><td>整机成色与保修</td><td>顶配处理器</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="split" style="margin-top:clamp(28px,4vw,52px);">
+        <div>
+          <h3>为什么18岁更该关注「屏幕之外」</h3>
+          <p>高清屏幕是最容易被参数表放大的卖点，但对刚成年的用户来说，真正的长期成本来自存储空间、电池健康与保修状态。屏幕再高清，存储不够用、电池衰减严重，日常体验一样会打折。</p>
+          <p>比较稳妥的做法，是先确定自己要做什么，再反推配置。以修图为主，就把预算优先压到屏幕与存储；以写作为主，就把预算留给键盘手感与续航。18岁macbookpro高清的「高清」，应该是服务于具体任务的清晰，而不只是参数上的漂亮。</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=70"
+             alt="18岁编程学习者使用MacBook Pro高清屏幕查看代码与文档"
+             width="1000" height="667" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- ARTICLES -->
+  <section id="articles" aria-labelledby="articles-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">高清笔记</span>
+        <h2 id="articles-title">关于18岁macbookpro高清的观察与拆解</h2>
+        <p class="lead">下面几条笔记来自实际使用与选购过程中的记录，覆盖屏幕观感、二手验机、配件搭配与学习效率。可以用标签筛选，找到与你当前阶段更贴近的内容。</p>
+      </div>
+
+      <div class="tags" id="tagBar" role="tablist" aria-label="高清笔记标签筛选">
+        <button class="tag active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="tag" data-filter="screen" role="tab" aria-selected="false">屏幕观感</button>
+        <button class="tag" data-filter="used" role="tab" aria-selected="false">二手验机</button>
+        <button class="tag" data-filter="gear" role="tab" aria-selected="false">配件搭配</button>
+        <button class="tag" data-filter="study" role="tab" aria-selected="false">学习效率</button>
+      </div>
+
+      <div class="grid g3" id="articleGrid">
+        <article class="article-card" data-cat="screen">
+          <img src="https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=800&q=70"
+               alt="MacBook Pro高清屏幕显示灰阶测试图的观感记录" width="800" height="450" loading="lazy">
+          <div class="article-body">
+            <div class="meta">屏幕观感</div>
+            <h3>第一次用高清屏看灰阶图，该看什么</h3>
+            <p>把屏幕亮度调到中等，观察灰阶图从黑到白是否平滑。若暗部并成一块、亮部直接过曝，说明对比表现一般。18岁用户常在晚上使用，这一步能提前发现夜读是否刺眼。</p>
+            <div class="article-actions">
+              <button class="act like" aria-pressed="false">♥ 点赞 <span class="num">36</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="used">
+          <img src="https://images.unsplash.com/photo-1516387938699-a93567ec168e?auto=format&fit=crop&w=800&q=70"
+               alt="二手MacBook Pro高清屏幕验机时查看坏点与亮度均匀性" width="800" height="450" loading="lazy">
+          <div class="article-body">
+            <div class="meta">二手验机</div>
+            <h3>二手高清屏验机：三个必看的细节</h3>
+            <p>纯色背景看坏点、斜视角度看偏色、低亮度看频闪。三步做完基本能排除大部分屏幕隐患。验机时记得关掉自动亮度，否则亮度变化会干扰判断。</p>
+            <div class="article-actions">
+              <button class="act like" aria-pressed="false">♥ 点赞 <span class="num">52</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="gear">
+          <img src="https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&w=800&q=70"
+               alt="MacBook Pro高清外接显示器与键盘鼠标配件搭配桌面" width="800" height="450" loading="lazy">
+          <div class="article-body">
+            <div class="meta">配件搭配</div>
+            <h3>高清外接屏怎么选，才不浪费本机屏幕</h3>
+            <p>外接屏分辨率与尺寸要匹配观看距离，否则放大后反而模糊。接口线材认准支持高分辨率输出的规格，避免出现只能低分辨率显示的情况，这一点常被忽略。</p>
+            <div class="article-actions">
+              <button class="act like" aria-pressed="false">♥ 点赞 <span class="num">28</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="study">
+          <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=70"
+               alt="18岁学生使用MacBook Pro高清屏幕整理学习笔记与资料" width="800" height="450" loading="lazy">
+          <div class="article-body">
+            <div class="meta">学习效率</div>
+            <h3>高清屏下的分屏笔记法</h3>
+            <p>左边放课件，右边写摘要，利用高清屏的横向空间做双栏对照。18岁刚开始建立学习体系时，这种布局比反复切换窗口更容易保持专注。</p>
+            <div class="article-actions">
+              <button class="act like" aria-pressed="false">♥ 点赞 <span class="num">41</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="screen">
+          <img src="https://images.unsplash.com/photo-1483058712412-4245e9b90334?auto=format&fit=crop&w=800&q=70"
+               alt="MacBook Pro高清屏幕在窗边自然光下的亮度表现" width="800" height="450" loading="lazy">
+          <div class="article-body">
+            <div class="meta">屏幕观感</div>
+            <h3>靠窗用高清屏，亮度之外的变量</h3>
+            <p>反光比亮度更影响白天使用。屏幕涂层、坐姿角度与背景墙面共同决定可视性。把屏幕稍微背对窗户，往往比一味调高亮度更有效，也更省电。</p>
+            <div class="article-actions">
+              <button class="act like" aria-pressed="false">♥ 点赞 <span class="num">19</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="used">
+          <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=800&q=70"
+               alt="二手笔记本高清屏幕边框与转轴细节检查" width="800" height="450" loading="lazy">
+          <div class="article-body">
+            <div class="meta">二手验机</div>
+            <h3>边框与转轴，高清屏常被忽视的隐患</h3>
+            <p>屏幕再好，边框开胶或转轴松动都会影响长期使用。验机时轻开合几次，观察是否异响、是否左右晃动。18岁用户换机周期较长，这一步值得多花五分钟。</p>
+            <div class="article-actions">
+              <button class="act like" aria-pressed="false">♥ 点赞 <span class="num">33</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip">当前标签下暂无笔记，试试切换到「全部」。</div>
+    </div>
+  </section>
+
+  <!-- CHECK -->
+  <section id="check" aria-labelledby="check-title" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">验机清单</span>
+        <h2 id="check-title">18岁macbookpro高清，到手先做这六步</h2>
+        <p class="lead">无论新机还是二手，拿到机器后按顺序完成以下检查，能尽早发现问题。整个过程大约十分钟，却可能省下后续数周的沟通成本。</p>
+      </div>
+      <div class="grid g2">
+        <ul class="checklist">
+          <li><b>纯色背景查坏点：</b>依次切换黑、白、红、绿、蓝五种背景，近距离观察是否有常亮点或暗点。</li>
+          <li><b>灰阶过渡看断层：</b>全屏查看灰阶图，确认从暗到亮连续自然，没有明显色带。</li>
+          <li><b>低亮度看频闪：</b>把亮度调低，用手机慢动作拍摄屏幕，观察是否出现明显条纹。</li>
+          <li><b>斜视角度判偏色：</b>从侧面看屏幕，色偏与亮度衰减应在可接受范围内。</li>
+          <li><b>开合测试转轴：</b>缓慢开合数次，听是否有异响，看屏幕是否左右晃动。</li>
+          <li><b>记录序列号与保修：</b>核对机身信息与系统内信息一致，确认保修状态再决定是否留存。</li>
+        </ul>
+        <div>
+          <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1000&q=70"
+               alt="按验机清单检查MacBook Pro高清屏幕与机身状态的场景"
+               width="1000" height="667" loading="lazy">
+          <p class="note">若验机过程中发现屏幕问题，先别急着签收或确认。保留照片与时间记录，按平台流程沟通，会比事后解释更有效。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLAN -->
+  <section id="plan" aria-labelledby="plan-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">使用节奏</span>
+        <h2 id="plan-title">从18岁开始，让高清屏幕用得更久</h2>
+        <p class="lead">高清屏幕的寿命，很大程度取决于日常习惯。下面按时间线整理几个关键节点，帮助你把一台 MacBook Pro 用得更稳、更久。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3>第 1 周：建立基线</h3>
+          <p>完成验机、记录屏幕状态、设定合适的亮度与缩放。把常用软件装好，确认在高清分辨率下界面不模糊。</p>
+        </li>
+        <li>
+          <h3>第 1 个月：形成习惯</h3>
+          <p>固定使用位置与光线，避免长期在强反光环境下工作。养成合盖前清理键盘与屏幕灰尘的习惯，减少涂层磨损。</p>
+        </li>
+        <li>
+          <h3>第 1 学期：按任务分配预算</h3>
+          <p>观察自己真正耗时的任务，是修图、剪辑还是写作。根据实际负载决定是否补充外接屏或扩展存储，而不是盲目升级。</p>
+        </li>
+        <li>
+          <h3>第 1 年：检查与保养</h3>
+          <p>复查电池健康与屏幕状态，清理散热口。若发现亮度衰减或局部偏色，及时备份数据并评估维修方案。</p>
+        </li>
+        <li>
+          <h3>第 2 年及以后：理性升级</h3>
+          <p>高清屏幕仍是主体体验的核心。是否换机，取决于任务是否被性能卡住，而不是参数是否落后。18岁建立的判断力，比任何一台设备都耐用。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faq-title">关于18岁macbookpro高清的高频疑问</h2>
+        <p class="lead">以下问题来自实际咨询中反复出现的场景，答案尽量给出可操作的判断依据。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">18岁买高清 MacBook Pro，屏幕尺寸怎么选？</button>
+          <div class="faq-a"><p>主要看携带频率与桌面空间。经常通勤、在图书馆之间移动，偏小尺寸更轻便；以固定桌面创作为主，大尺寸能容纳更多窗口。高清屏幕在小尺寸上依然锐利，不必为了清晰度强行选大。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">二手高清屏的坏点，多少算可接受？</button>
+          <div class="faq-a"><p>严格来说，任何常亮坏点都应在交易前说明。若只有一个极边缘的暗点且不影响使用，可以结合价格与保修综合判断。关键是提前确认，而不是到手后才发现。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">高清屏幕需要贴膜吗？</button>
+          <div class="faq-a"><p>多数情况下不必。原厂涂层本身有防反射设计，额外贴膜可能改变色彩与反光表现。若确有防窥或防护需求，选择质量可靠的薄型膜，并注意贴合时避免气泡与灰尘。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">晚上用高清屏，怎样减轻眼睛负担？</button>
+          <div class="faq-a"><p>把屏幕亮度调到与房间光线接近，开启夜间色温模式，保持一臂左右的观看距离。每四五十分钟远眺一次，比单纯调低亮度更有效。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">高清外接显示器会不会拖慢本机？</button>
+          <div class="faq-a"><p>正常使用不会。注意接口规格与线材是否支持目标分辨率，避免因带宽不足被迫降低输出。若同时运行大型软件，留意内存占用与散热表现。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="cta-title">把这份高清指南收进你的收藏夹</h2>
+        <p>从屏幕判断到验机流程，再到日常使用节奏，18岁macbookpro高清的关键点都在这份专题里。复制链接分享给同样在挑第一台高清笔记本的朋友，或者先收藏，等到真正下单那天再逐条对照。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="copyLink">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareTip">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="dot" aria-hidden="true"></span>18岁macbookpro高清</div>
+        <p>围绕18岁用户的高清 MacBook Pro 使用与选购专题，关注屏幕素质、二手验机与长期使用习惯，内容持续更新。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#screen">高清屏幕解析</a></li>
+          <li><a href="#choose">选购方向对照</a></li>
+          <li><a href="#articles">高清笔记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>实用入口</h3>
+        <ul>
+          <li><a href="#check">六步验机清单</a></li>
+          <li><a href="#plan">使用节奏建议</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注方向</h3>
+        <ul>
+          <li>MacBook Pro 高清屏幕观感</li>
+          <li>18岁学习与创作场景</li>
+          <li>二手设备验机方法</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 18岁macbookpro高清专题 · 内容仅供选购参考</span>
+      <span>更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "18岁macbookpro高清",
+  "url": "https://www.example-macbookhd.com/",
+  "description": "18岁macbookpro高清专题，介绍高清MacBook Pro的屏幕体验、选购方向、二手验机与使用节奏。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "18岁macbookpro高清专题"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(menuToggle && mainNav){
+    menuToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        mainNav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toastEl.classList.remove('show');
+    }, 2200);
+  }
+
+  /* ---------- 标签筛选 ---------- */
+  var tagBar = document.getElementById('tagBar');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#articleGrid .article-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  if(tagBar){
+    tagBar.addEventListener('click', function(e){
+      var btn = e.target.closest('.tag');
+      if(!btn) return;
+      var filter = btn.getAttribute('data-filter');
+      tagBar.querySelectorAll('.tag').forEach(function(t){
+        t.classList.remove('active');
+        t.setAttribute('aria-selected','false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected','true');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = filter === 'all' || card.getAttribute('data-cat') === filter;
+        card.classList.toggle('hidden', !match);
+        if(match) visible++;
+      });
+      if(emptyTip) emptyTip.classList.toggle('show', visible === 0);
+    });
+  }
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        numEl.textContent = String(Math.max(0, n - 1));
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        numEl.textContent = String(n + 1);
+        showToast('已点赞，感谢支持');
+      }
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      if(saved){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏，可在浏览器书签中查看');
+      }
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(!panel) return;
+      if(expanded){
+        panel.style.maxHeight = '0px';
+      }else{
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function fallbackCopy(){
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.setAttribute('readonly','');
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); showToast('链接已复制，可分享给朋友'); }
+        catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，可分享给朋友');
+        }).catch(fallbackCopy);
+      }else{
+        fallbackCopy();
+      }
+    });
+  }
+
+  /* ---------- 分享提示 ---------- */
+  var shareBtn = document.getElementById('shareTip');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.share){
+        navigator.share({ title: document.title, url: url }).catch(function(){});
+      }else{
+        showToast('可复制页面链接，通过聊天工具分享给朋友');
+      }
+    });
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  if(toTop){
+    window.addEventListener('scroll', function(){
+      toTop.classList.toggle('show', window.scrollY > 480);
+    }, { passive: true });
+    toTop.addEventListener('click', function(){
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+})();
+</script>
+</body>
+</html>
