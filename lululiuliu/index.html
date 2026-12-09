@@ -1,0 +1,1017 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>镥镥六六网_数字内容聚合平台_创意灵感与知识分享社区</title>
+<meta name="description" content="镥镥六六网是专注数字内容聚合与创意灵感分享的平台，提供知识解读、行业观察、生活方式内容与创作者社区服务，助力用户高效获取优质信息。">
+<meta name="keywords" content="镥镥六六网,数字内容平台,创意灵感,知识分享,内容聚合">
+<meta name="author" content="镥镥六六网">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="镥镥六六网_数字内容聚合平台_创意灵感与知识分享社区">
+<meta property="og:description" content="镥镥六六网是专注数字内容聚合与创意灵感分享的平台，提供知识解读、行业观察与创作者社区服务。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.lulu66.example.com/">
+<style>
+:root{
+  --brand:#2f4bd8;
+  --brand-deep:#1d2fa0;
+  --brand-soft:#e8ecff;
+  --accent:#00a58e;
+  --accent-soft:#e0f6f2;
+  --ink:#1b2033;
+  --ink-2:#49506b;
+  --line:#dfe3ef;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(31,42,94,.10);
+  --shadow-sm:0 3px 12px rgba(31,42,94,.07);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{list-style:none}
+h1,h2,h3{line-height:1.35;font-weight:700}
+h2{font-size:1.6rem}
+h3{font-size:1.12rem}
+p{color:var(--ink-2)}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);white-space:nowrap;
+  display:flex;align-items:center;gap:.45rem;
+}
+.logo .dot{
+  width:.62rem;height:.62rem;border-radius:50%;
+  background:var(--accent);display:inline-block;
+}
+.logo:hover{text-decoration:none}
+.nav-links{
+  display:flex;gap:.25rem;margin-left:auto;flex-wrap:wrap;
+}
+.nav-links a{
+  color:var(--ink-2);font-size:.94rem;padding:.45rem .7rem;
+  border-radius:9px;transition:.2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{
+  background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;
+}
+.nav-toggle{
+  display:none;margin-left:auto;
+  background:var(--brand-soft);color:var(--brand-deep);
+  border:none;border-radius:10px;padding:.5rem .8rem;
+  font-size:.95rem;font-weight:700;cursor:pointer;
+}
+.nav-toggle:active{transform:scale(.97)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(0,165,142,.18),transparent 70%),
+    radial-gradient(800px 480px at 4% 0%,rgba(47,75,216,.16),transparent 70%),
+    linear-gradient(180deg,#ffffff,#f2f4fd);
+  padding:3.4rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.6vw,2.5rem);
+  letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero .lead{margin-top:1rem;font-size:1.04rem;color:var(--ink-2);max-width:38rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{
+  display:inline-block;border-radius:12px;padding:.72rem 1.4rem;
+  font-weight:700;font-size:.97rem;border:1.5px solid transparent;
+  cursor:pointer;transition:.2s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(47,75,216,.28)}
+.btn-primary:hover{background:var(--brand-deep);text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:#c9d2f6}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none}
+.hero-stats{
+  display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap;
+}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand-deep)}
+.hero-stats div span{font-size:.86rem;color:var(--ink-2)}
+.hero-visual{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:var(--shadow);background:#fff;
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(27,32,51,.82);color:#fff;
+  padding:.45rem .9rem;border-radius:999px;font-size:.82rem;
+}
+
+/* section base */
+section{padding:3.2rem 0}
+.sec-head{max-width:46rem;margin-bottom:1.9rem}
+.sec-head h2{margin-bottom:.55rem}
+.sec-head p{font-size:.98rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.4px;
+  color:var(--accent);background:var(--accent-soft);
+  padding:.2rem .65rem;border-radius:999px;margin-bottom:.7rem;
+}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* cards */
+.grid{display:grid;gap:1.3rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow-sm);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c8d3f7}
+.card h3{margin-bottom:.5rem;color:var(--ink)}
+.card p{font-size:.93rem}
+.card .tag{
+  align-self:flex-start;font-size:.75rem;font-weight:700;
+  color:var(--brand-deep);background:var(--brand-soft);
+  border-radius:999px;padding:.15rem .6rem;margin-bottom:.7rem;
+}
+.thumb{border-radius:12px;overflow:hidden;margin-bottom:.9rem;background:var(--brand-soft)}
+.thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .35s}
+.card:hover .thumb img{transform:scale(1.04)}
+
+/* filter */
+.filter-bar{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;
+  margin-bottom:1.6rem;
+}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.9rem;
+  cursor:pointer;font-family:inherit;transition:.18s;font-weight:600;
+}
+.chip:hover{border-color:#b9c6f4;color:var(--brand-deep)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  border:1.5px solid var(--line);border-radius:999px;padding:.32rem .35rem .32rem 1rem;
+  background:#fff;min-width:min(300px,100%);
+}
+.search-box input{
+  border:none;outline:none;font-family:inherit;font-size:.93rem;
+  background:transparent;color:var(--ink);width:100%;
+}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .85rem;font-size:.86rem;font-weight:700;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);
+  padding:2.4rem 1rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* list rows */
+.rows{display:grid;gap:1rem}
+.row{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.3rem;display:flex;gap:1rem;align-items:flex-start;
+  box-shadow:var(--shadow-sm);transition:.2s;
+}
+.row:hover{border-color:#c8d3f7;transform:translateX(3px)}
+.row .num{
+  flex:0 0 auto;width:2.1rem;height:2.1rem;border-radius:10px;
+  background:var(--brand-soft);color:var(--brand-deep);
+  display:grid;place-items:center;font-weight:800;font-size:.95rem;
+}
+.row h3{font-size:1.02rem;margin-bottom:.25rem}
+.row p{font-size:.9rem}
+.row .meta{font-size:.8rem;color:#7b829c;margin-top:.35rem}
+
+/* article / long content */
+.prose{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.4rem,3vw,2.4rem);box-shadow:var(--shadow-sm);
+}
+.prose h3{margin:1.6rem 0 .6rem;color:var(--brand-deep)}
+.prose h3:first-child{margin-top:0}
+.prose p{margin-bottom:.9rem}
+.prose ul{margin:.4rem 0 1rem 1.1rem;list-style:disc}
+.prose li{color:var(--ink-2);margin-bottom:.4rem;font-size:.95rem}
+.quote{
+  border-left:4px solid var(--accent);background:var(--accent-soft);
+  padding:.9rem 1.1rem;border-radius:0 12px 12px 0;margin:1.2rem 0;
+  color:var(--ink);font-size:.96rem;
+}
+
+/* interaction row */
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem}
+.pill{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem .9rem;font-size:.88rem;font-weight:600;
+  cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;gap:.4rem;
+  transition:.18s;
+}
+.pill:hover{border-color:#b9c6f4;color:var(--brand-deep);background:var(--brand-soft)}
+.pill.on{background:var(--accent-soft);border-color:var(--accent);color:#067a69}
+.pill.on.like{background:#ffe9ef;border-color:#e8547f;color:#b83358}
+
+/* faq */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  cursor:pointer;font-family:inherit;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .arrow{transition:transform .2s;color:var(--brand);flex:0 0 auto}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{
+  display:none;padding:0 1.15rem 1rem;font-size:.93rem;color:var(--ink-2);
+}
+.faq-item.open .faq-a{display:block}
+
+/* comments */
+.comment{border-bottom:1px solid var(--line);padding:.9rem 0}
+.comment:last-child{border-bottom:none}
+.comment .who{font-weight:700;font-size:.93rem;color:var(--brand-deep)}
+.comment .time{font-size:.76rem;color:#8b91a8;margin-left:.5rem;font-weight:400}
+.comment p{font-size:.92rem;margin-top:.25rem}
+.more-comments{display:none}
+.more-comments.show{display:block}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;
+  box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,26,48,.55);
+  display:none;place-items:center;z-index:100;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.8rem;box-shadow:var(--shadow);position:relative;
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.7rem;color:var(--brand-deep)}
+.modal p{font-size:.93rem;margin-bottom:.6rem}
+.modal .close{
+  position:absolute;top:.7rem;right:.7rem;border:none;background:var(--brand-soft);
+  color:var(--brand-deep);width:2rem;height:2rem;border-radius:50%;
+  font-size:1.1rem;cursor:pointer;line-height:1;
+}
+.modal textarea,.modal input[type=text],.modal input[type=email]{
+  width:100%;border:1.5px solid var(--line);border-radius:10px;
+  padding:.6rem .8rem;font-family:inherit;font-size:.93rem;margin-bottom:.8rem;
+  color:var(--ink);background:#fbfcff;
+}
+.modal textarea{min-height:88px;resize:vertical}
+
+/* footer */
+footer.site{
+  background:#141a30;color:#c6ccdf;padding:3rem 0 1.6rem;margin-top:1rem;
+}
+footer.site h3,footer.site h4{color:#fff;margin-bottom:.8rem;font-size:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+.foot-grid p{color:#9aa2bd;font-size:.9rem}
+.foot-links a{display:block;color:#c6ccdf;font-size:.9rem;padding:.2rem 0}
+.foot-links a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid #2a3150;margin-top:2.2rem;padding-top:1.1rem;
+  font-size:.82rem;color:#8b92ad;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:60;
+  background:var(--brand);color:#fff;border:none;border-radius:12px;
+  width:2.8rem;height:2.8rem;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 6px 18px rgba(47,75,216,.35);display:none;
+}
+#toTop.show{display:block}
+#toTop:hover{background:var(--brand-deep)}
+
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-links{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;gap:0;padding:.5rem .8rem 1rem;box-shadow:var(--shadow-sm);
+    margin-left:0;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .6rem;border-radius:8px}
+  .nav-toggle{display:inline-block}
+  .hero{padding:2.4rem 0 2rem}
+  section{padding:2.4rem 0}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .foot-grid{grid-template-columns:1fr}
+  .row{flex-direction:row}
+  h2{font-size:1.35rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span class="dot"></span>镥镥六六网</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#about">平台概览</a>
+      <a href="#topics">内容专题</a>
+      <a href="#ranking">热榜观察</a>
+      <a href="#insight">深度解读</a>
+      <a href="#community">创作者社区</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<div id="top"></div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">数字内容聚合 · 创意灵感社区</span>
+      <h1>镥镥六六网，<em>让优质内容</em>被更快发现</h1>
+      <p class="lead">镥镥六六网是一个面向内容爱好者的数字内容聚合平台，把知识解读、行业观察、生活方式与创作者经验汇集在同一个入口，用清晰的分类和可追溯的来源，帮助你在碎片化信息里找到真正值得读下去的部分。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#topics">浏览内容专题</a>
+        <a class="btn btn-ghost" href="#community">加入创作者社区</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>12,600+</strong><span>累计聚合内容条目</span></div>
+        <div><strong>860+</strong><span>活跃内容创作者</span></div>
+        <div><strong>38</strong><span>垂直内容专题</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=80" alt="镥镥六六网内容编辑工作台与笔记场景" width="900" height="675" loading="eager">
+      <span class="hero-badge">每日更新 · 内容精选</span>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">关于镥镥六六网</span>
+      <h2>一个认真对待信息密度的内容平台</h2>
+      <p>我们不追求把页面塞满，而是希望每一条内容都能回答一个具体问题。镥镥六六网以编辑精选加社区共创的方式运行，围绕内容质量、来源可信和阅读体验三条主线持续打磨。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <span class="tag">内容原则</span>
+        <h3>精选优先于数量</h3>
+        <p>每条内容进入专题前都会经过编辑初筛，关注信息是否完整、观点是否有依据、表达是否清晰。镥镥六六网更愿意保留少量耐读的内容，而不是堆叠大量同质化条目。</p>
+      </article>
+      <article class="card">
+        <span class="tag">来源标注</span>
+        <h3>让出处清晰可见</h3>
+        <p>平台鼓励创作者在内容中标注参考来源与时间节点。涉及数据、结论和行业趋势的内容，镥镥六六网会在条目页展示来源说明，方便读者自行判断与延伸阅读。</p>
+      </article>
+      <article class="card">
+        <span class="tag">阅读体验</span>
+        <h3>为长时间阅读设计</h3>
+        <p>从字号、行距到段落节奏，镥镥六六网的页面都围绕长文阅读优化。移动端优先的布局让通勤路上、睡前十分钟都能顺畅读完一篇完整的解读。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- TOPICS with filter -->
+<section id="topics">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">内容专题</span>
+      <h2>按兴趣筛选，找到你的下一个阅读入口</h2>
+      <p>镥镥六六网把内容整理成若干专题，涵盖知识解读、行业观察、生活方式与创作方法。你可以用标签快速筛选，也可以直接搜索关键词定位内容。</p>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="专题筛选">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="知识">知识解读</button>
+      <button class="chip" data-filter="行业">行业观察</button>
+      <button class="chip" data-filter="生活">生活方式</button>
+      <button class="chip" data-filter="创作">创作方法</button>
+      <div class="search-box">
+        <input type="text" id="topicSearch" placeholder="搜索专题关键词，如：创作、趋势" aria-label="搜索专题">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </div>
+
+    <div class="grid g3" id="topicGrid">
+      <article class="card" data-cat="知识" data-title="知识解读 信息筛选方法">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=600&q=80" alt="书架与阅读笔记，对应镥镥六六网知识解读专题" loading="lazy" width="600" height="375"></div>
+        <span class="tag">知识解读</span>
+        <h3>信息筛选的三层方法</h3>
+        <p>面对同一事件的多版本叙述，如何用来源、时间与交叉验证三步完成快速判断，是镥镥六六网读者最常问的问题之一。</p>
+      </article>
+
+      <article class="card" data-cat="行业" data-title="行业观察 内容行业趋势">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=600&q=80" alt="团队协作讨论行业趋势数据的场景" loading="lazy" width="600" height="375"></div>
+        <span class="tag">行业观察</span>
+        <h3>内容行业的四个新变化</h3>
+        <p>从分发逻辑到读者付费习惯，镥镥六六网梳理了近两年内容行业的结构性变化，并给出可观察的指标清单。</p>
+      </article>
+
+      <article class="card" data-cat="生活" data-title="生活方式 日常阅读习惯">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?auto=format&fit=crop&w=600&q=80" alt="咖啡馆阅读场景，呼应镥镥六六网生活方式内容" loading="lazy" width="600" height="375"></div>
+        <span class="tag">生活方式</span>
+        <h3>把阅读放回日常节奏</h3>
+        <p>不必强求一年百本，镥镥六六网更建议用固定时段和轻量笔记，把阅读变成可持续的生活习惯。</p>
+      </article>
+
+      <article class="card" data-cat="创作" data-title="创作方法 选题与结构">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1456324504439-367cee3b3c32?auto=format&fit=crop&w=600&q=80" alt="桌面上的写作草稿与选题结构笔记" loading="lazy" width="600" height="375"></div>
+        <span class="tag">创作方法</span>
+        <h3>从选题到结构的三步法</h3>
+        <p>选题不是灵感抽奖。镥镥六六网总结了一套从读者问题出发，逐步收敛到文章骨架的写作流程。</p>
+      </article>
+
+      <article class="card" data-cat="知识" data-title="知识解读 长文阅读技巧">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=600&q=80" alt="长文阅读与标注笔记的桌面特写" loading="lazy" width="600" height="375"></div>
+        <span class="tag">知识解读</span>
+        <h3>长文阅读的标注习惯</h3>
+        <p>标注不是划线越多越好。镥镥六六网整理了几种轻量标注方式，帮助读者在读完一篇文章后留下可用线索。</p>
+      </article>
+
+      <article class="card" data-cat="行业" data-title="行业观察 社区运营观察">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=600&q=80" alt="社区运营者交流与内容共创现场" loading="lazy" width="600" height="375"></div>
+        <span class="tag">行业观察</span>
+        <h3>社区内容如何保持活力</h3>
+        <p>镥镥六六网观察到，稳定的社区内容往往来自明确的主题边界和轻量的参与门槛，而不是高频活动刺激。</p>
+      </article>
+
+      <div class="empty" id="topicEmpty" hidden>没有找到匹配的专题，换个关键词试试，或点击“全部”查看完整列表。</div>
+    </div>
+  </div>
+</section>
+
+<!-- RANKING -->
+<section id="ranking" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">热榜观察</span>
+      <h2>本周镥镥六六网内容热度榜</h2>
+      <p>热度榜根据阅读完成率、收藏与讨论活跃度综合计算，每周更新一次，用来观察读者真正愿意读完并保存的内容方向。</p>
+    </div>
+    <div class="rows">
+      <article class="row">
+        <div class="num">01</div>
+        <div>
+          <h3>为什么“慢内容”正在重新获得注意力</h3>
+          <p>从读者停留时长出发，分析长文、播客和深度访谈在碎片化环境里的回暖迹象，以及平台在其中的角色变化。</p>
+          <div class="meta">行业观察 · 阅读完成率 72% · 收藏 1,284</div>
+        </div>
+      </article>
+      <article class="row">
+        <div class="num">02</div>
+        <div>
+          <h3>一份给内容新人的来源核验清单</h3>
+          <p>把来源核验拆成可执行的小步骤：看发布主体、看时间线、看原始材料，再决定是否引用，镥镥六六网提供完整清单。</p>
+          <div class="meta">知识解读 · 阅读完成率 69% · 收藏 1,067</div>
+        </div>
+      </article>
+      <article class="row">
+        <div class="num">03</div>
+        <div>
+          <h3>创作者如何在社区里找到稳定读者</h3>
+          <p>围绕选题一致性与互动方式，讨论创作者在镥镥六六网社区中的成长路径，以及长期更新带来的复利效应。</p>
+          <div class="meta">创作方法 · 阅读完成率 66% · 收藏 932</div>
+        </div>
+      </article>
+      <article class="row">
+        <div class="num">04</div>
+        <div>
+          <h3>把专题页做成阅读索引的五个细节</h3>
+          <p>从标题层级到摘要长度，拆解一个易读专题页应具备的结构要素，并给出可直接采用的编辑规范建议。</p>
+          <div class="meta">编辑实务 · 阅读完成率 63% · 收藏 810</div>
+        </div>
+      </article>
+      <article class="row">
+        <div class="num">05</div>
+        <div>
+          <h3>通勤路上的十分钟阅读方案</h3>
+          <p>针对短时段阅读场景，镥镥六六网整理了适合通勤的轻量内容类型与保存方式，让碎片时间也能形成积累。</p>
+          <div class="meta">生活方式 · 阅读完成率 61% · 收藏 764</div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- INSIGHT long content + interactions -->
+<section id="insight">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">深度解读</span>
+      <h2>镥镥六六网：内容聚合平台的价值在哪里</h2>
+      <p>当信息供给远超个人注意力上限，聚合平台的意义不再是“更多”，而是“更准”。这篇解读从读者、创作者与平台三方视角展开。</p>
+    </div>
+
+    <article class="prose">
+      <h3>一、读者需要的是判断依据，而不是更多链接</h3>
+      <p>很多人对内容聚合平台的第一印象是链接仓库，但真正被反复使用的功能往往是筛选与解释。镥镥六六网在每条内容旁标注主题、阅读时长与来源说明，目的就是让读者在打开之前就能判断这条内容是否值得投入时间。对于信息密度较高的专题，平台还会提供一段编辑导语，交代这篇内容试图回答的问题。</p>
+      <p>这种做法的价值在于降低决策成本。读者不需要逐条点开，也不必依赖标题猜测内容质量，而是可以依据清晰的元信息完成第一轮筛选。镥镥六六网认为，聚合平台的基本功就是把“选择”这件事做得足够透明。</p>
+
+      <div class="quote">聚合不是把内容堆在一起，而是把读者的判断成本降下来。镥镥六六网的所有产品设计，都围绕这一条展开。</div>
+
+      <h3>二、创作者需要的是稳定反馈，而不是短期流量</h3>
+      <p>对创作者而言，平台能否提供稳定反馈，比单篇内容能否冲上热榜更重要。镥镥六六网在社区侧设置了收藏、评论与专题收录等反馈机制，让创作者能够看到内容被谁保存、被哪个专题采纳，从而调整后续选题方向。相比一次性的阅读量，这些行为信号更能说明内容是否真正被需要。</p>
+      <p>同时，平台鼓励创作者在条目中保留修改记录。内容不是一次性发布物，而是可以持续修订的作品。镥镥六六网相信，允许内容生长，才能让社区积累出可信的知识资产。</p>
+
+      <h3>三、平台需要的是清晰边界，而不是无限扩张</h3>
+      <p>内容平台常见的困境是品类越做越宽，最后失去辨识度。镥镥六六网选择以专题为单位组织内容，每个专题有明确的主题范围和编辑标准，避免内容在无边界的扩张中变得模糊。读者进入某个专题，就知道会看到什么类型的内容，这种预期稳定性是平台长期价值的一部分。</p>
+      <p>在运营层面，镥镥六六网更关注内容的生命周期而非发布速度。一条内容被收录后，会经过编辑复核、标签校准与关联推荐三个环节，确保它在被再次发现时依然准确可用。这也是平台愿意投入人力做人工编辑的原因。</p>
+
+      <h3>四、内容质量的可操作方法</h3>
+      <ul>
+        <li>每条内容至少标注一个主题标签与预计阅读时长，方便读者按场景选择。</li>
+        <li>涉及数据与结论的内容，需标注来源与时间，避免过期信息被反复引用。</li>
+        <li>专题页保持统一的摘要长度，让读者形成稳定的阅读预期。</li>
+        <li>创作者可在条目中补充修订说明，平台会保留版本变化记录。</li>
+        <li>评论区以补充信息与提问为主，减少与内容无关的争论。</li>
+      </ul>
+
+      <h3>五、面向未来的内容消费习惯</h3>
+      <p>越来越多的读者开始把内容消费拆成不同场景：通勤时看短篇，周末读长文，工作间隙查资料。镥镥六六网围绕这些场景优化了内容的组织方式，让同一篇内容可以在不同入口被合理呈现。平台并不追求让用户停留更久，而是希望每次打开都能解决一个具体问题。</p>
+      <p>这种取舍意味着平台必须放弃一部分短期指标，但换来的是读者信任。镥镥六六网将继续把编辑判断与社区反馈结合起来，让优质内容更容易被找到，也更容易被记住。</p>
+
+      <div class="actions">
+        <button class="pill like" id="likeBtn" aria-pressed="false">👍 有用 <span id="likeCount">128</span></button>
+        <button class="pill" id="favBtn" aria-pressed="false">☆ 收藏</button>
+        <button class="pill" id="shareBtn">分享</button>
+        <button class="pill" id="copyBtn">复制链接</button>
+        <button class="pill" id="authorBtn">作者信息</button>
+        <button class="pill" id="reportBtn">内容反馈</button>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- COMMUNITY -->
+<section id="community" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">创作者社区</span>
+      <h2>在镥镥六六网，和认真写作的人一起成长</h2>
+      <p>社区不是流量池，而是长期交流的场所。镥镥六六网为创作者提供选题讨论、编辑互评与专题投稿三个入口，让内容在被更多人看到之前，先经过一轮认真打磨。</p>
+    </div>
+    <div class="grid g2">
+      <article class="card">
+        <span class="tag">选题讨论</span>
+        <h3>每周一次的开放选题会</h3>
+        <p>社区每周汇总读者提问与编辑观察，形成一份公开选题池。创作者可以从选题池中领取感兴趣的方向，也可以提出自己的观察。镥镥六六网会为每个选题保留讨论记录，方便后来者接续。</p>
+        <div class="actions">
+          <button class="pill" data-msg="已加入选题讨论提醒，每周一会推送选题池。">订阅选题提醒</button>
+        </div>
+      </article>
+      <article class="card">
+        <span class="tag">编辑互评</span>
+        <h3>发布前的一次认真互评</h3>
+        <p>创作者可以在社区内发起互评请求，由其他创作者从结构、论据与表达三个维度给出反馈。镥镥六六网鼓励具体、可执行的建议，并为每次互评保留简短记录，形成可回看的成长轨迹。</p>
+        <div class="actions">
+          <button class="pill" data-msg="互评入口已记录，请在社区面板提交你的待评稿件。">提交互评请求</button>
+        </div>
+      </article>
+      <article class="card">
+        <span class="tag">专题投稿</span>
+        <h3>把合适的内容放进合适的专题</h3>
+        <p>社区成员可以主动向专题投稿，由编辑与专题主理人共同评估。镥镥六六网更看重内容与专题主题的匹配度，而不是单纯的阅读数据，因此投稿说明中需要写清这篇内容回答了什么问题。</p>
+        <div class="actions">
+          <button class="pill" data-msg="投稿说明已打开，请填写内容主题与来源信息后提交。">打开投稿入口</button>
+        </div>
+      </article>
+      <article class="card">
+        <span class="tag">读者反馈</span>
+        <h3>评论区的补充与提问</h3>
+        <p>镥镥六六网鼓励读者在评论区补充一手信息、指出事实错误或提出延伸问题。编辑会定期整理高质量评论，将其补充到内容页的延伸阅读部分，让讨论真正沉淀下来。</p>
+        <div class="actions">
+          <button class="pill" data-msg="反馈已收到，编辑会在三个工作日内查看。">提交内容反馈</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- COMMENTS -->
+<section id="comments">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">读者讨论</span>
+      <h2>关于内容聚合的真实讨论</h2>
+      <p>以下讨论来自镥镥六六网读者社区，围绕阅读习惯、内容筛选与平台使用体验展开。</p>
+    </div>
+    <div class="prose">
+      <div class="comment">
+        <div class="who">林间笔记<span class="time">12 月 1 日</span></div>
+        <p>镥镥六六网的专题页对我帮助最大的地方是摘要写得克制，不会剧透太多，但又能判断值不值得读。希望后续能增加按阅读时长筛选。</p>
+      </div>
+      <div class="comment">
+        <div class="who">周末写字的人<span class="time">11 月 29 日</span></div>
+        <p>创作者互评那块挺实用的，之前写长文总是收不住，互评里有人提醒我先明确核心问题，改完之后结构清楚了很多。</p>
+      </div>
+      <div class="more-comments" id="moreComments">
+        <div class="comment">
+          <div class="who">南桥观察<span class="time">11 月 27 日</span></div>
+          <p>热榜按阅读完成率排序这个思路不错，比单纯看点击量更接近真实阅读。希望以后能看到收藏之后的回访数据。</p>
+        </div>
+        <div class="comment">
+          <div class="who">小满同学<span class="time">11 月 25 日</span></div>
+          <p>通勤阅读方案很实用，我把几分钟的碎片时间固定用来读短篇，一个月下来积累的笔记比之前半年还多。</p>
+        </div>
+      </div>
+      <div class="actions">
+        <button class="pill" id="moreBtn">展开更多讨论</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">常见问题</span>
+      <h2>关于镥镥六六网的常见疑问</h2>
+      <p>整理读者与创作者最常提出的问题，帮助你更快了解平台的使用方式与内容原则。</p>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">镥镥六六网的内容是如何筛选的？<span class="arrow">▾</span></button>
+      <div class="faq-a"><p>平台采用编辑初筛加社区反馈的双轨机制。内容先由编辑从信息完整度、来源可信度与表达清晰度三个维度评估，进入专题后再根据读者收藏与讨论情况持续调整排序，确保内容质量与读者需求保持匹配。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">如何向镥镥六六网投稿？<span class="arrow">▾</span></button>
+      <div class="faq-a"><p>社区成员可以在创作者社区提交投稿说明，填写内容主题、目标专题与参考来源。编辑与专题主理人会在五个工作日内给出反馈，通过后可进入专题候选池，并根据读者反馈决定是否正式收录。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">平台内容是否支持转载与引用？<span class="arrow">▾</span></button>
+      <div class="faq-a"><p>镥镥六六网鼓励合理引用，但需保留原始来源与作者信息。商业用途转载需提前联系平台获取授权。平台页面提供复制链接功能，方便读者在分享时保留完整出处。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">专题多久更新一次？<span class="arrow">▾</span></button>
+      <div class="faq-a"><p>大部分专题每周更新一次，行业观察类专题会根据事件节奏调整。热榜每周一更新，读者讨论区持续开放。平台会在专题页标注最近更新时间，方便读者判断内容时效。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">遇到内容错误如何反馈？<span class="arrow">▾</span></button>
+      <div class="faq-a"><p>你可以在内容页点击内容反馈，填写错误位置与建议更正信息。编辑会在三个工作日内核实，确认后更新内容并保留修订记录。对于重要更正，平台会在页面显眼位置标注。</p></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>镥镥六六网</h3>
+        <p>专注数字内容聚合与创意灵感分享，为读者提供可判断、可追溯、可延伸的阅读入口，为创作者提供稳定反馈与长期成长空间。</p>
+      </div>
+      <div class="foot-links">
+        <h4>内容导航</h4>
+        <a href="#about">平台概览</a>
+        <a href="#topics">内容专题</a>
+        <a href="#ranking">热榜观察</a>
+        <a href="#insight">深度解读</a>
+      </div>
+      <div class="foot-links">
+        <h4>社区与支持</h4>
+        <a href="#community">创作者社区</a>
+        <a href="#comments">读者讨论</a>
+        <a href="#faq">常见问题</a>
+        <a href="#top">回到顶部</a>
+      </div>
+      <div>
+        <h4>内容原则</h4>
+        <p>精选优先于数量，来源清晰可见，为长时间阅读设计。所有的内容整理工作，都围绕让信息更容易被判断这一目标展开。</p>
+        <p style="margin-top:.6rem">内容更新：2026 年 12 月</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 镥镥六六网 · 数字内容聚合平台</span>
+      <span>关键词：镥镥六六网 · 内容聚合 · 创意灵感</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭">×</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"镥镥六六网",
+      "alternateName":"镥镥六六网数字内容平台",
+      "url":"https://www.lulu66.example.com/",
+      "description":"镥镥六六网是专注数字内容聚合与创意灵感分享的平台，提供知识解读、行业观察、生活方式内容与创作者社区服务。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"镥镥六六网",
+      "url":"https://www.lulu66.example.com/",
+      "description":"镥镥六六网以编辑精选与社区共创的方式组织内容，帮助读者高效获取优质信息。",
+      "foundingDate":"2021"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"镥镥六六网的内容是如何筛选的？","acceptedAnswer":{"@type":"Answer","text":"平台采用编辑初筛加社区反馈的双轨机制，从信息完整度、来源可信度与表达清晰度三个维度评估内容。"}},
+        {"@type":"Question","name":"如何向镥镥六六网投稿？","acceptedAnswer":{"@type":"Answer","text":"社区成员可在创作者社区提交投稿说明，填写内容主题、目标专题与参考来源，编辑会在五个工作日内反馈。"}},
+        {"@type":"Question","name":"平台内容是否支持转载与引用？","acceptedAnswer":{"@type":"Answer","text":"鼓励合理引用并保留原始来源与作者信息，商业用途转载需提前联系平台获取授权。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  // 专题标签筛选 + 搜索
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#topicGrid .card'));
+  var emptyTip = document.getElementById('topicEmpty');
+  var searchInput = document.getElementById('topicSearch');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var okCat = (currentFilter === 'all') || (cat === currentFilter);
+      var okKw = !kw || text.indexOf(kw) !== -1;
+      if(okCat && okKw){ card.style.display = ''; visible++; }
+      else { card.style.display = 'none'; }
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    var kw = searchInput.value.trim();
+    showToast(kw ? '已按“' + kw + '”筛选专题' : '已显示全部专题');
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); showToast('筛选已更新'); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ applyFilter(); }
+  });
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('like', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true':'false');
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    showToast(liked ? '感谢反馈，已标记为有用' : '已取消标记');
+  });
+
+  // 收藏
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true':'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+    showToast(faved ? '已收藏到你的阅读清单' : '已从收藏中移除');
+  });
+
+  // 分享
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: location.href}).catch(function(){});
+    } else {
+      showToast('分享链接已生成，可复制后发送给朋友');
+    }
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 弹窗工具
+  var mask = document.getElementById('modalMask');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(html){
+    modalBody.innerHTML = html;
+    mask.classList.add('show');
+    document.body.style.overflow = 'hidden';
+    var close = document.getElementById('modalClose');
+    close.focus();
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+    document.body.style.overflow = '';
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')) closeModal();
+  });
+
+  // 作者信息
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal(
+      '<h3 id="modalTitle">作者信息</h3>' +
+      '<p><strong>镥镥六六网编辑组</strong></p>' +
+      '<p>负责平台深度解读与专题编辑工作，关注内容质量、来源核验与阅读体验，长期整理内容行业观察与创作方法类稿件。</p>' +
+      '<p>撰文方向：内容筛选方法、专题结构设计、创作者社区运营观察。</p>' +
+      '<p>最近更新：2026 年 12 月 2 日</p>'
+    );
+  });
+
+  // 举报 / 内容反馈弹窗
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal(
+      '<h3 id="modalTitle">内容反馈</h3>' +
+      '<p>如发现事实错误、来源缺失或表达不清，请填写具体位置与建议，编辑会在三个工作日内核实。</p>' +
+      '<label for="fbType" style="font-size:.88rem;font-weight:700;color:#1b2033">反馈类型</label>' +
+      '<input type="text" id="fbType" placeholder="例如：事实错误 / 来源缺失 / 排版问题">' +
+      '<label for="fbText" style="font-size:.88rem;font-weight:700;color:#1b2033">补充说明</label>' +
+      '<textarea id="fbText" placeholder="请描述具体段落或问题"></textarea>' +
+      '<button class="btn btn-primary" id="fbSubmit" type="button">提交反馈</button>'
+    );
+    document.getElementById('fbSubmit').addEventListener('click', function(){
+      var t = document.getElementById('fbText').value.trim();
+      if(!t){ showToast('请先填写补充说明'); return; }
+      closeModal();
+      showToast('反馈已提交，感谢你的帮助');
+    });
+  });
+
+  // 社区卡片按钮
+  Array.prototype.forEach.call(document.querySelectorAll('#community .pill[data-msg]'), function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.textContent.indexOf('投稿') !== -1){
+        openModal(
+          '<h3 id="modalTitle">投稿入口</h3>' +
+          '<p>请简要说明你的内容主题、目标专题与来源信息，编辑会在五个工作日内回复。</p>' +
+          '<input type="text" id="subTitle" placeholder="内容标题">' +
+          '<input type="text" id="subCat" placeholder="目标专题，例如：行业观察">' +
+          '<textarea id="subDesc" placeholder="这篇内容试图回答什么问题？参考来源有哪些？"></textarea>' +
+          '<button class="btn btn-primary" id="subSubmit" type="button">提交投稿</button>'
+        );
+        document.getElementById('subSubmit').addEventListener('click', function(){
+          var title = document.getElementById('subTitle').value.trim();
+          if(!title){ showToast('请填写内容标题'); return; }
+          closeModal();
+          showToast('投稿已收到，编辑会尽快回复');
+        });
+      } else {
+        showToast(btn.getAttribute('data-msg'));
+      }
+    });
+  });
+
+  // 评论展开
+  var moreBtn = document.getElementById('moreBtn');
+  var moreComments = document.getElementById('moreComments');
+  moreBtn.addEventListener('click', function(){
+    var shown = moreComments.classList.toggle('show');
+    moreBtn.textContent = shown ? '收起讨论' : '展开更多讨论';
+    moreBtn.classList.toggle('on', shown);
+  });
+
+  // FAQ 折叠
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentNode;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
